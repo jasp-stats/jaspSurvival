@@ -20,20 +20,17 @@ test_that("ParametricSurvivalAnalysis results match", {
   set.seed(1)
   results <- jaspTools::runAnalysis("ParametricSurvivalAnalysis", dataset, opts)
 
-  table <- results[["results"]][["coefficientsTable"]][["data"]]
-  jaspTools::expect_equal_tables(table,
-    list("shape", 4.2915822230105, 3.26359179265917, "", 0.599578151105757, 5.64337672937124, "",
-         "scale", 58.9848686965314, 3.51992857757795, "", 84.8326414632811, 988.433332798213, "",
-         "Reciprocal(stress_K)", 1861.61866572779, 713.133113625267, 0.00148821807158453,
-         585.972783766249, 3010.10421783031, 3.17697121317227))
+  snapshotTableNode <- results[["results"]][["coefficientsTable"]]
+  table <- snapshotTableNode[["data"]]
+  jaspTools::expect_snapshot_table(snapshotTableNode, "coefficients")
 
-  table <- results[["results"]][["modelEquations"]][["data"]]
-  jaspTools::expect_equal_tables(table,
-    list("Model 1", "log(scale) = 4.077 + 1861.619 * (1 / stress_K)", "shape = 4.292"))
+  snapshotTableNode <- results[["results"]][["modelEquations"]]
+  table <- snapshotTableNode[["data"]]
+  jaspTools::expect_snapshot_table(snapshotTableNode, "model-equations")
 
-  table <- results[["results"]][["summaryTable"]][["data"]]
-  jaspTools::expect_equal_tables(table,
-    list(522.276293326997, 526.479885471983, 3, -258.138146663499))
+  snapshotTableNode <- results[["results"]][["summaryTable"]]
+  table <- snapshotTableNode[["data"]]
+  jaspTools::expect_snapshot_table(snapshotTableNode, "summary")
 
 })
 

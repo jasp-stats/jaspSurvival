@@ -1,0 +1,34 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "model": "Model 1",
+      "scale": "log(scale) = 4.077 + 1861.619 * (1 / stress_K)",
+      "shape": "shape = 4.292"
+    }
+  ],
+  "footnotes": [],
+  "name": "modelEquations",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "model",
+        "title": "Model",
+        "type": "string"
+      },
+      {
+        "name": "shape",
+        "title": "shape",
+        "type": "string"
+      },
+      {
+        "name": "scale",
+        "title": "scale",
+        "type": "string"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Fitted Model Equations"
+}
