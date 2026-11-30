@@ -1,0 +1,51 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "est": 1.0643010893018068,
+      "lower": 0.9480347129276759,
+      "model": "H₁",
+      "param": "age",
+      "upper": 1.1948263003903603
+    }
+  ],
+  "footnotes": [],
+  "name": "hazardRatioTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "model",
+        "title": "Model",
+        "type": "string"
+      },
+      {
+        "name": "param",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "est",
+        "title": "Hazard Ratio",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "lower",
+        "overTitle": "95% CI",
+        "title": "Lower",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "upper",
+        "overTitle": "95% CI",
+        "title": "Upper",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Hazard Ratios Estimates Table"
+}

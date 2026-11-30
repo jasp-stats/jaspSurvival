@@ -1,0 +1,50 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "chisq": 44.913746237973044,
+      "df": 7.990098619230819,
+      "p": 3.785267197960176e-07,
+      "param": "G",
+      "variance": 6.082738840326614
+    }
+  ],
+  "footnotes": [],
+  "name": "frailtyTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "param",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "variance",
+        "title": "Variance",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "chisq",
+        "title": "Chi Square",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "df",
+        "title": "df",
+        "type": "number"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "p",
+        "title": "p",
+        "type": "pvalue"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Frailty Summary Table"
+}
