@@ -83,7 +83,8 @@ RecurrentEventAnalysis(
   setSeed = FALSE,
   subgroup = list(types = list(), value = list()),
   time = list(types = list(), value = ""),
-  timeType = "cumulative"
+  timeType = "cumulative",
+  ...
 )
 }
 \arguments{
@@ -272,6 +273,9 @@ Defaults to \code{FALSE}.}
 \item{time, }{Select cumulative interval endpoints or interval durations. Rows must follow the observation order within each subgroup.}
 
 \item{timeType, }{Choose how Time describes the observation intervals. Each sequence starts at zero. Maximum likelihood uses an interval-count likelihood rather than an exact-event-time likelihood.}
+
+\item{...}{options that are not an argument of this function: the options of an older version of the
+analysis, to be used together with `version`. They are upgraded to the options of this version.}
 }
 \description{
 Model recurrent events from event counts in successive observation intervals. Fit each independent test sequence separately using Subgroup.

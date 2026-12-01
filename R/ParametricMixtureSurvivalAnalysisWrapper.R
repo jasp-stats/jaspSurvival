@@ -343,6 +343,8 @@
 #' @param subgroup, Fit separate models for each combination of the selected factors' levels.
 #' @param timeToEvent, Select the variable that represents the time until the event or censoring occurs. Only available when Censoring Type is set to Right.
 #' @param weights, Select a variable of positive integer case frequencies. Each value gives the number of observations represented by that row.
+#' @param ... options that are not an argument of this function: the options of an older version of the
+#'   analysis, to be used together with `version`. They are upgraded to the options of this version.
 ParametricMixtureSurvivalAnalysis <- function(
           data = NULL,
           version = "1",
@@ -594,9 +596,15 @@ ParametricMixtureSurvivalAnalysis <- function(
           setSeed = FALSE,
           subgroup = list(types = list(), value = list()),
           timeToEvent = list(types = list(), value = ""),
-          weights = list(types = list(), value = "")) {
+          weights = list(types = list(), value = ""),
+          ...) {
 
-   options <- mget(names(formals(sys.function())), envir = environment(), inherits = FALSE)
+   options <- mget(setdiff(names(formals(sys.function())), "..."), envir = environment(), inherits = FALSE)
+   options <- c(options, list(...))
+   if (!all(nzchar(names(options))) || anyDuplicated(names(options)))
+      stop("The extra options given to ParametricMixtureSurvivalAnalysis must be named, each name once.")
+   if (...length() > 0L && missing(version))
+      stop("ParametricMixtureSurvivalAnalysis has no option ", paste(names(list(...)), collapse = ", "), ". Options of an older version need the `version` they were written for.")
    options[["data"]] <- NULL
    options[["version"]] <- NULL
 

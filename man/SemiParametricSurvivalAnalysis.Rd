@@ -74,7 +74,8 @@ SemiParametricSurvivalAnalysis(
   testsWald = FALSE,
   timeToEvent = list(types = list(), value = ""),
   vovkSellke = FALSE,
-  weights = list(types = list(), value = "")
+  weights = list(types = list(), value = ""),
+  ...
 )
 }
 \arguments{
@@ -231,7 +232,7 @@ Defaults to \code{FALSE}.}
 \item{residualPlotResidualVsTime, }{Plot residuals versus time to detect non-proportional hazards. Available only for Martingale or Deviance residuals.
 Defaults to \code{FALSE}.}
 
-\item{strata, }{Select variables to define strata, allowing separate baseline hazard functions for each stratum.}
+\item{strata, }{Select variables to define strata, allowing separate baseline hazard functions for each stratum. Stratification always applies to both models, even when these variables are removed from Model Terms. Interactions with strata are only included when explicitly selected.}
 
 \item{testsLikelihoodRatio, }{Include the Likelihood Ratio Test in the model summary.
 Defaults to \code{FALSE}.}
@@ -248,6 +249,9 @@ Defaults to \code{FALSE}.}
 Defaults to \code{FALSE}.}
 
 \item{weights, }{Select a variable for case weights, weighting each observation accordingly in the model.}
+
+\item{...}{options that are not an argument of this function: the options of an older version of the
+analysis, to be used together with `version`. They are upgraded to the options of this version.}
 }
 \description{
 This analysis performs a Cox proportional hazards regression, a statistical method used in survival analysis to examine the relationship between the time until an event occurs (such as death or failure) and one or more predictor variables. It helps you understand how different factors influence the risk or hazard of the event happening at any given time. The Cox model is particularly useful because it can handle censored data (when the event has not occurred for some subjects during the study period) and does not require assumptions about the baseline hazard function.

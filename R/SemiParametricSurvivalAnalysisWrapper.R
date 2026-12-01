@@ -116,7 +116,7 @@
 #'    Defaults to \code{FALSE}.
 #' @param residualPlotResidualVsTime, Plot residuals versus time to detect non-proportional hazards. Available only for Martingale or Deviance residuals.
 #'    Defaults to \code{FALSE}.
-#' @param strata, Select variables to define strata, allowing separate baseline hazard functions for each stratum.
+#' @param strata, Select variables to define strata, allowing separate baseline hazard functions for each stratum. Stratification always applies to both models, even when these variables are removed from Model Terms. Interactions with strata are only included when explicitly selected.
 #' @param testsLikelihoodRatio, Include the Likelihood Ratio Test in the model summary.
 #'    Defaults to \code{FALSE}.
 #' @param testsScore, Include the Score (Log-Rank) Test in the model summary. Disabled when a Frailty variable is specified.
@@ -127,6 +127,8 @@
 #' @param vovkSellke, Include the Vovk-Sellke maximum p-ratio for each coefficient.
 #'    Defaults to \code{FALSE}.
 #' @param weights, Select a variable for case weights, weighting each observation accordingly in the model.
+#' @param ... options that are not an argument of this function: the options of an older version of the
+#'   analysis, to be used together with `version`. They are upgraded to the options of this version.
 SemiParametricSurvivalAnalysis <- function(
           data = NULL,
           version = "1",
@@ -197,9 +199,15 @@ SemiParametricSurvivalAnalysis <- function(
           testsWald = FALSE,
           timeToEvent = list(types = list(), value = ""),
           vovkSellke = FALSE,
-          weights = list(types = list(), value = "")) {
+          weights = list(types = list(), value = ""),
+          ...) {
 
-   options <- mget(names(formals(sys.function())), envir = environment(), inherits = FALSE)
+   options <- mget(setdiff(names(formals(sys.function())), "..."), envir = environment(), inherits = FALSE)
+   options <- c(options, list(...))
+   if (!all(nzchar(names(options))) || anyDuplicated(names(options)))
+      stop("The extra options given to SemiParametricSurvivalAnalysis must be named, each name once.")
+   if (...length() > 0L && missing(version))
+      stop("SemiParametricSurvivalAnalysis has no option ", paste(names(list(...)), collapse = ", "), ". Options of an older version need the `version` they were written for.")
    options[["data"]] <- NULL
    options[["version"]] <- NULL
 

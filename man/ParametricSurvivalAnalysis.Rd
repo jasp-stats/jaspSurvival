@@ -252,7 +252,8 @@ ParametricSurvivalAnalysis(
   setSeed = FALSE,
   subgroup = list(types = list(), value = list()),
   timeToEvent = list(types = list(), value = ""),
-  weights = list(types = list(), value = "")
+  weights = list(types = list(), value = ""),
+  ...
 )
 }
 \arguments{
@@ -727,6 +728,9 @@ Defaults to \code{FALSE}.}
 \item{timeToEvent, }{Select the variable that represents the time until the event or censoring occurs. Only available when Censoring Type is set to Right.}
 
 \item{weights, }{Select a variable of positive integer case frequencies. Each value gives the number of observations represented by that row.}
+
+\item{...}{options that are not an argument of this function: the options of an older version of the
+analysis, to be used together with `version`. They are upgraded to the options of this version.}
 }
 \description{
 This analysis performs a parametric survival analysis.

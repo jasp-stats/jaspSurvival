@@ -40,7 +40,8 @@ NonParametricSurvivalAnalysis(
   testsLogRank = FALSE,
   testsPetoAndPeto = FALSE,
   timeToEvent = list(types = list(), value = ""),
-  weights = list(types = list(), value = "")
+  weights = list(types = list(), value = ""),
+  ...
 )
 }
 \arguments{
@@ -123,6 +124,9 @@ Defaults to \code{FALSE}.}
 \item{timeToEvent, }{Select the variable that represents the time until the event or censoring occurs.}
 
 \item{weights, }{Select a variable for case weights, weighting each observation accordingly in the model.}
+
+\item{...}{options that are not an argument of this function: the options of an older version of the
+analysis, to be used together with `version`. They are upgraded to the options of this version.}
 }
 \description{
 This analysis computes a survival curve for censored data using the Kaplan-Meier estimator for single-event survival data. It estimates the probability of survival over time, allowing you to understand and visualize the distribution of survival times within your data. The analysis accommodates censored observations (subjects for whom the event has not occurred during the study period) and enables comparison of survival curves across different groups using statistical tests such as the Log-Rank test, Peto and Peto test, and Fleming-Harrington test. Additionally, you can generate life tables to summarize survival data at specified intervals.
