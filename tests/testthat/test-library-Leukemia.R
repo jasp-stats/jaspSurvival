@@ -1,12 +1,12 @@
 context("Library: Leukemia")
 
 # This test file was auto-generated from a JASP example file.
-# The JASP file is stored in tests/testthat/jaspfiles/library/.
+# The JASP file is stored in inst/examples/.
 
 test_that("NonParametricSurvivalAnalysis results match", {
 
   # Load from JASP example file
-  jaspFile <- testthat::test_path("jaspfiles", "library", "Leukemia.jasp")
+  jaspFile <- testthat::test_path("..", "..", "inst", "examples", "Leukemia.jasp")
   opts <- jaspTools::analysisOptions(jaspFile)
   dataset <- jaspTools::extractDatasetFromJASPFile(jaspFile)
 
