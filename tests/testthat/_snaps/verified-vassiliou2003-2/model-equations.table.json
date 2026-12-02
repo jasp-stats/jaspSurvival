@@ -1,0 +1,34 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "model": "Model 1",
+      "scale": "log(scale) = -9.726 + 5630.326 * (1 / temp_K) + 0.281 * (1 / humidity)",
+      "shape": "shape = 5.874"
+    }
+  ],
+  "footnotes": [],
+  "name": "modelEquations",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "model",
+        "title": "Model",
+        "type": "string"
+      },
+      {
+        "name": "shape",
+        "title": "shape",
+        "type": "string"
+      },
+      {
+        "name": "scale",
+        "title": "scale",
+        "type": "string"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Fitted Model Equations"
+}

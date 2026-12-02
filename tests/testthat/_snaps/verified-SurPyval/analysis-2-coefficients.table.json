@@ -1,0 +1,67 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "estimate": -1.177198437280167,
+      "lower": -2.089869625243936,
+      "parameter": "a",
+      "se": 0.4656571218465252,
+      "upper": -0.26452724931639815
+    },
+    {
+      "estimate": 0.0419647408403258,
+      "lower": 0.008655820338497988,
+      "parameter": "b",
+      "se": 0.016994659475666054,
+      "upper": 0.07527366134215362
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "Confidence intervals are based on normal approximation."
+    }
+  ],
+  "name": "coefficientsTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "parameter",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "estimate",
+        "title": "Estimate",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "se",
+        "title": "Standard Error",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "lower",
+        "overTitle": "95% CI",
+        "title": "Lower",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "upper",
+        "overTitle": "95% CI",
+        "title": "Upper",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Coefficients Summary"
+}

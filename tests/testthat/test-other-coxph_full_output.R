@@ -14,15 +14,13 @@ test_that("SemiParametricSurvivalAnalysis (analysis 1) results match", {
   set.seed(1)
   results <- jaspTools::runAnalysis("SemiParametricSurvivalAnalysis", dataset, opts)
 
-  table <- results[["results"]][["modelFitTable"]][["data"]]
-  jaspTools::expect_equal_tables(table,
-    list(0.5, 0, "H<unicode>", 0.5, 0, "H<unicode>"))
+  snapshotTableNode <- results[["results"]][["modelFitTable"]]
+  table <- snapshotTableNode[["data"]]
+  jaspTools::expect_snapshot_table(snapshotTableNode, "analysis-1-model-fit")
 
-  table <- results[["results"]][["summaryTable"]][["data"]]
-  jaspTools::expect_equal_tables(table,
-    list(69.9698807423251, 69.9698807423251, 0, -34.9849403711626, "H<unicode>",
-     69.9698807423251, 69.9698807423251, 0, -34.9849403711626, "H<unicode>"
-    ))
+  snapshotTableNode <- results[["results"]][["summaryTable"]]
+  table <- snapshotTableNode[["data"]]
+  jaspTools::expect_snapshot_table(snapshotTableNode, "analysis-1-summary")
 
   plotName <- results[["results"]][["surivalPlot"]][["data"]]
   testPlot <- results[["state"]][["figures"]][[plotName]][["obj"]]
@@ -41,27 +39,25 @@ test_that("SemiParametricSurvivalAnalysis (analysis 2) results match", {
   set.seed(1)
   results <- jaspTools::runAnalysis("SemiParametricSurvivalAnalysis", dataset, opts)
 
-  table <- results[["results"]][["estimatesTable"]][["data"]]
-  jaspTools::expect_equal_tables(table,
-    list(0.161619857406316, 0.0641310047945991, "H<unicode>", "age", 0.00115695361003499,
-         0.0497401245026422, 0.259108710018033, 3.24928534100736))
+  snapshotTableNode <- results[["results"]][["estimatesTable"]]
+  table <- snapshotTableNode[["data"]]
+  jaspTools::expect_snapshot_table(snapshotTableNode, "analysis-2-estimates")
 
-  table <- results[["results"]][["hazardRatioTable"]][["data"]]
-  jaspTools::expect_equal_tables(table,
-    list(1.17541333170913, 1.0662320711259, "H<unicode>", "age", 1.29577466085843))
+  snapshotTableNode <- results[["results"]][["hazardRatioTable"]]
+  table <- snapshotTableNode[["data"]]
+  jaspTools::expect_snapshot_table(snapshotTableNode, "analysis-2-hazard-ratio")
 
-  table <- results[["results"]][["modelFitTable"]][["data"]]
-  jaspTools::expect_equal_tables(table,
-    list(0.5, 0, "H<unicode>", 0.784403669724771, 0.0826697943707723, "H<unicode>"
-    ))
+  snapshotTableNode <- results[["results"]][["modelFitTable"]]
+  table <- snapshotTableNode[["data"]]
+  jaspTools::expect_snapshot_table(snapshotTableNode, "analysis-2-model-fit")
 
   plotName <- results[["results"]][["proportionalHazardsPlots"]][["collection"]][["proportionalHazardsPlots_plot1"]][["data"]]
   testPlot <- results[["state"]][["figures"]][[plotName]][["obj"]]
   jaspTools::expect_equal_plots(testPlot, "analysis-2_figure-1_jaspcolumn1")
 
-  table <- results[["results"]][["proportionalHazardsTable"]][["data"]]
-  jaspTools::expect_equal_tables(table,
-    list(0.69143093228958, 1, 0.405678093672719, "age", 0.69143093228958, 1, 0.405678093672719, "Global"))
+  snapshotTableNode <- results[["results"]][["proportionalHazardsTable"]]
+  table <- snapshotTableNode[["data"]]
+  jaspTools::expect_snapshot_table(snapshotTableNode, "analysis-2-proportional-hazards")
 
   plotName <- results[["results"]][["residualsPlots"]][["collection"]][["residualsPlots_residualPlotResidualHistogram"]][["data"]]
   testPlot <- results[["state"]][["figures"]][[plotName]][["obj"]]
@@ -79,21 +75,17 @@ test_that("SemiParametricSurvivalAnalysis (analysis 2) results match", {
   testPlot <- results[["state"]][["figures"]][[plotName]][["obj"]]
   jaspTools::expect_equal_plots(testPlot, "analysis-2_figure-5_residuals-vs-time")
 
-  table <- results[["results"]][["summaryTable"]][["data"]]
-  jaspTools::expect_equal_tables(table,
-    list(69.9698807423251, 69.9698807423251, 0, -34.9849403711626, "H<unicode>",
-     57.6762945821649, 58.1612012319529, 1, -27.8381472910825, "H<unicode>"
-    ))
+  snapshotTableNode <- results[["results"]][["summaryTable"]]
+  table <- snapshotTableNode[["data"]]
+  jaspTools::expect_snapshot_table(snapshotTableNode, "analysis-2-summary")
 
   plotName <- results[["results"]][["surivalPlot"]][["data"]]
   testPlot <- results[["state"]][["figures"]][[plotName]][["obj"]]
   jaspTools::expect_equal_plots(testPlot, "analysis-2_figure-6_survival-plot")
 
-  table <- results[["results"]][["testsTable"]][["data"]]
-  jaspTools::expect_equal_tables(table,
-    list(14.2935861601602, 1, 0.000156396864322538, "Likelihood ratio",
-     10.56, 1, 0.00115695361003499, "Wald", 12.2594057581327, 1,
-     0.000462918900551385, "Score"))
+  snapshotTableNode <- results[["results"]][["testsTable"]]
+  table <- snapshotTableNode[["data"]]
+  jaspTools::expect_snapshot_table(snapshotTableNode, "analysis-2-tests")
 
 })
 
@@ -108,27 +100,25 @@ test_that("SemiParametricSurvivalAnalysis (analysis 3) results match", {
   set.seed(1)
   results <- jaspTools::runAnalysis("SemiParametricSurvivalAnalysis", dataset, opts)
 
-  table <- results[["results"]][["estimatesTable"]][["data"]]
-  jaspTools::expect_equal_tables(table,
-    list(0.123879936963637, 0.00658864744672992, "H<unicode>", "age", 0.0384465599789823,
-         0.0598435942915716, 0.241171226480544, 2.07006177403158))
+  snapshotTableNode <- results[["results"]][["estimatesTable"]]
+  table <- snapshotTableNode[["data"]]
+  jaspTools::expect_snapshot_table(snapshotTableNode, "analysis-3-estimates")
 
-  table <- results[["results"]][["hazardRatioTable"]][["data"]]
-  jaspTools::expect_equal_tables(table,
-    list(1.13187996589524, 1.00661040033211, "H<unicode>", "age", 1.2727389432618))
+  snapshotTableNode <- results[["results"]][["hazardRatioTable"]]
+  table <- snapshotTableNode[["data"]]
+  jaspTools::expect_snapshot_table(snapshotTableNode, "analysis-3-hazard-ratio")
 
-  table <- results[["results"]][["modelFitTable"]][["data"]]
-  jaspTools::expect_equal_tables(table,
-    list(0.5, 0, "H<unicode>", 0.727272727272727, 0.0801742821534724, "H<unicode>"
-    ))
+  snapshotTableNode <- results[["results"]][["modelFitTable"]]
+  table <- snapshotTableNode[["data"]]
+  jaspTools::expect_snapshot_table(snapshotTableNode, "analysis-3-model-fit")
 
   plotName <- results[["results"]][["proportionalHazardsPlots"]][["collection"]][["proportionalHazardsPlots_plot1"]][["data"]]
   testPlot <- results[["state"]][["figures"]][[plotName]][["obj"]]
   jaspTools::expect_equal_plots(testPlot, "analysis-3_figure-1_jaspcolumn1")
 
-  table <- results[["results"]][["proportionalHazardsTable"]][["data"]]
-  jaspTools::expect_equal_tables(table,
-    list(1.12442304908746, 1, 0.288968046598394, "age", 1.12442304908746, 1, 0.288968046598394, "Global"))
+  snapshotTableNode <- results[["results"]][["proportionalHazardsTable"]]
+  table <- snapshotTableNode[["data"]]
+  jaspTools::expect_snapshot_table(snapshotTableNode, "analysis-3-proportional-hazards")
 
   plotName <- results[["results"]][["residualsPlots"]][["collection"]][["residualsPlots_residualPlotResidualHistogram"]][["data"]]
   testPlot <- results[["state"]][["figures"]][[plotName]][["obj"]]
@@ -146,21 +136,17 @@ test_that("SemiParametricSurvivalAnalysis (analysis 3) results match", {
   testPlot <- results[["state"]][["figures"]][[plotName]][["obj"]]
   jaspTools::expect_equal_plots(testPlot, "analysis-3_figure-5_residuals-vs-time")
 
-  table <- results[["results"]][["summaryTable"]][["data"]]
-  jaspTools::expect_equal_tables(table,
-    list(39.9744289913238, 39.9744289913238, 0, -19.9872144956619, "H<unicode>",
-     36.8843005777971, 37.3692072275851, 1, -17.4421502888985, "H<unicode>"
-    ))
+  snapshotTableNode <- results[["results"]][["summaryTable"]]
+  table <- snapshotTableNode[["data"]]
+  jaspTools::expect_snapshot_table(snapshotTableNode, "analysis-3-summary")
 
   plotName <- results[["results"]][["surivalPlot"]][["data"]]
   testPlot <- results[["state"]][["figures"]][[plotName]][["obj"]]
   jaspTools::expect_equal_plots(testPlot, "analysis-3_figure-6_survival-plot")
 
-  table <- results[["results"]][["testsTable"]][["data"]]
-  jaspTools::expect_equal_tables(table,
-    list(5.09012841352668, 1, 0.0240624098359963, "Likelihood ratio", 4.29,
-     1, 0.0384465599789823, "Wald", 4.70976604255119, 1, 0.0299917329389107,
-     "Score"))
+  snapshotTableNode <- results[["results"]][["testsTable"]]
+  table <- snapshotTableNode[["data"]]
+  jaspTools::expect_snapshot_table(snapshotTableNode, "analysis-3-tests")
 
 })
 
@@ -175,32 +161,29 @@ test_that("SemiParametricSurvivalAnalysis (analysis 4) results match", {
   set.seed(1)
   results <- jaspTools::runAnalysis("SemiParametricSurvivalAnalysis", dataset, opts)
 
-  table <- results[["results"]][["estimatesTable"]][["data"]]
-  jaspTools::expect_equal_tables(table,
-    list(0.062318329555653, -0.0533641603851853, "H<unicode>", "age",
-         0.291043368786259, 0.0590227630983666, 0.178000819496491, 1.05583551640566))
+  snapshotTableNode <- results[["results"]][["estimatesTable"]]
+  table <- snapshotTableNode[["data"]]
+  jaspTools::expect_snapshot_table(snapshotTableNode, "analysis-4-estimates")
 
-  table <- results[["results"]][["frailtyTable"]][["data"]]
-  jaspTools::expect_equal_tables(table,
-    list(44.913746237973, 7.99009861923082, 3.78526719796018e-07, "G", 6.08273884032661))
+  snapshotTableNode <- results[["results"]][["frailtyTable"]]
+  table <- snapshotTableNode[["data"]]
+  jaspTools::expect_snapshot_table(snapshotTableNode, "analysis-4-frailty")
 
-  table <- results[["results"]][["hazardRatioTable"]][["data"]]
-  jaspTools::expect_equal_tables(table,
-    list(1.06430108930181, 0.948034712927676, "H<unicode>", "age", 1.19482630039036))
+  snapshotTableNode <- results[["results"]][["hazardRatioTable"]]
+  table <- snapshotTableNode[["data"]]
+  jaspTools::expect_snapshot_table(snapshotTableNode, "analysis-4-hazard-ratio")
 
-  table <- results[["results"]][["modelFitTable"]][["data"]]
-  jaspTools::expect_equal_tables(table,
-    list(0.967889908256881, 0.00811146577439577, "H<unicode>", 0.967889908256881,
-     0.0149858635085453, "H<unicode>"))
+  snapshotTableNode <- results[["results"]][["modelFitTable"]]
+  table <- snapshotTableNode[["data"]]
+  jaspTools::expect_snapshot_table(snapshotTableNode, "analysis-4-model-fit")
 
   plotName <- results[["results"]][["proportionalHazardsPlots"]][["collection"]][["proportionalHazardsPlots_plot1"]][["data"]]
   testPlot <- results[["state"]][["figures"]][[plotName]][["obj"]]
   jaspTools::expect_equal_plots(testPlot, "analysis-4_figure-1_jaspcolumn1")
 
-  table <- results[["results"]][["proportionalHazardsTable"]][["data"]]
-  jaspTools::expect_equal_tables(table,
-    list(0.0195685732474866, 0.986724813170825, 0.885250200704232, "age", 0.0195685732474866,
-         8.97682343240164, 0.999999999981531, "Global"))
+  snapshotTableNode <- results[["results"]][["proportionalHazardsTable"]]
+  table <- snapshotTableNode[["data"]]
+  jaspTools::expect_snapshot_table(snapshotTableNode, "analysis-4-proportional-hazards")
 
   plotName <- results[["results"]][["residualsPlots"]][["collection"]][["residualsPlots_residualPlotResidualHistogram"]][["data"]]
   testPlot <- results[["state"]][["figures"]][[plotName]][["obj"]]
@@ -218,20 +201,17 @@ test_that("SemiParametricSurvivalAnalysis (analysis 4) results match", {
   testPlot <- results[["state"]][["figures"]][[plotName]][["obj"]]
   jaspTools::expect_equal_plots(testPlot, "analysis-4_figure-5_residuals-vs-time")
 
-  table <- results[["results"]][["summaryTable"]][["data"]]
-  jaspTools::expect_equal_tables(table,
-    list(40.4496091964594, 44.4249273993426, 8.19811030560462, -12.0266942926251,
-     "H<unicode>", 44.1391919021048, 48.4921132784491, 8.97682343240164,
-     -13.0927725186507, "H<unicode>"))
+  snapshotTableNode <- results[["results"]][["summaryTable"]]
+  table <- snapshotTableNode[["data"]]
+  jaspTools::expect_snapshot_table(snapshotTableNode, "analysis-4-summary")
 
   plotName <- results[["results"]][["surivalPlot"]][["data"]]
   testPlot <- results[["state"]][["figures"]][[plotName]][["obj"]]
   jaspTools::expect_equal_plots(testPlot, "analysis-4_figure-6_survival-plot")
 
-  table <- results[["results"]][["testsTable"]][["data"]]
-  jaspTools::expect_equal_tables(table,
-    list(43.7843357050237, 8.97682343240164, 1.51557952374564e-06, "Likelihood ratio"
-    ))
+  snapshotTableNode <- results[["results"]][["testsTable"]]
+  table <- snapshotTableNode[["data"]]
+  jaspTools::expect_snapshot_table(snapshotTableNode, "analysis-4-tests")
 
 })
 
