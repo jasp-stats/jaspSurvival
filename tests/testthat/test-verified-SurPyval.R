@@ -18,13 +18,17 @@ test_that("RecurrentEventAnalysis (analysis 1) results match", {
   table <- snapshotTableNode[["data"]]
   jaspTools::expect_snapshot_table(snapshotTableNode, "analysis-1-coefficients")
 
+  # The fitted confidence bounds differ slightly on macOS.
+  confidenceBounds <- if (Sys.info()[["sysname"]] == "Darwin")
+    list(at1.lower1 = c(atol = 1e-6), at1.upper1 = c(atol = 1e-6))
+
   snapshotTableNode <- results[["results"]][["cumulativeEventsTable"]]
   table <- snapshotTableNode[["data"]]
-  jaspTools::expect_snapshot_table(snapshotTableNode, "analysis-1-cumulative-events")
+  jaspTools::expect_snapshot_table(snapshotTableNode, "analysis-1-cumulative-events", columns = confidenceBounds)
 
   snapshotTableNode <- results[["results"]][["eventIntensityTable"]]
   table <- snapshotTableNode[["data"]]
-  jaspTools::expect_snapshot_table(snapshotTableNode, "analysis-1-event-intensity")
+  jaspTools::expect_snapshot_table(snapshotTableNode, "analysis-1-event-intensity", columns = confidenceBounds)
 
   snapshotTableNode <- results[["results"]][["summaryTable"]]
   table <- snapshotTableNode[["data"]]
