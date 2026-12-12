@@ -1,0 +1,108 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "coefficient": "shape",
+      "est": 5.874444492250883,
+      "lower": 3.7886721610501115,
+      "pValue": "",
+      "se": 1.3145686704410429,
+      "upper": 9.10849411762558,
+      "z": ""
+    },
+    {
+      "coefficient": "scale",
+      "est": 5.970201406641467e-05,
+      "lower": 4.651909285868374e-07,
+      "pValue": "",
+      "se": 0.00014787708594457777,
+      "upper": 0.007662080802852592,
+      "z": ""
+    },
+    {
+      "coefficient": "Reciprocal(temp_K)",
+      "est": 5630.326396885473,
+      "lower": 3846.5922243345276,
+      "pValue": 6.147850565794674e-10,
+      "se": 910.0851784118549,
+      "upper": 7414.060569436418,
+      "z": 6.186592783227916
+    },
+    {
+      "coefficient": "Reciprocal(humidity)",
+      "est": 0.28059831627843385,
+      "lower": 0.0914107583958213,
+      "pValue": 0.003649479560658277,
+      "se": 0.09652603791442084,
+      "upper": 0.4697858741610464,
+      "z": 2.90697020556474
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "P-values are based on a Wald test."
+    },
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "Regression coefficients for scale act on its log link."
+    }
+  ],
+  "name": "coefficientsTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "coefficient",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "est",
+        "title": "Estimate",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "se",
+        "title": "Standard Error",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "lower",
+        "overTitle": "95% CI",
+        "title": "Lower",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "upper",
+        "overTitle": "95% CI",
+        "title": "Upper",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "z",
+        "title": "z",
+        "type": "number"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "pValue",
+        "title": "p",
+        "type": "pvalue"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Coefficients Summary"
+}

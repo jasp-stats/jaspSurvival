@@ -1,0 +1,62 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "chiSqr": 14.293586160160174,
+      "df": 1,
+      "p": 0.00015639686432253796,
+      "test": "Likelihood ratio"
+    },
+    {
+      "chiSqr": 10.56,
+      "df": 1,
+      "p": 0.0011569536100349946,
+      "test": "Wald"
+    },
+    {
+      "chiSqr": 12.259405758132692,
+      "df": 1,
+      "p": 0.00046291890055138513,
+      "test": "Score"
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "Tests are based on the H₁ model."
+    }
+  ],
+  "name": "testsTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "test",
+        "title": "Test",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "chiSqr",
+        "title": "Chi Square",
+        "type": "number"
+      },
+      {
+        "name": "df",
+        "title": "df",
+        "type": "integer"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "p",
+        "title": "p",
+        "type": "pvalue"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Model Tests Table"
+}
