@@ -1,0 +1,40 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "at1.estimate": 1.3738472305314091,
+      "at1.lower1": 0.82574652959289,
+      "at1.upper1": 2.285757366451637
+    }
+  ],
+  "footnotes": [],
+  "name": "eventIntensityTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "format": "sf:4;dp:3",
+        "name": "at1.estimate",
+        "overTitle": "Event Intensity (Time: 40)",
+        "title": "Estimate",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "at1.lower1",
+        "overTitle": "Event Intensity (Time: 40)",
+        "title": "Lower 95%",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "at1.upper1",
+        "overTitle": "Event Intensity (Time: 40)",
+        "title": "Upper 95%",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Event Intensity"
+}

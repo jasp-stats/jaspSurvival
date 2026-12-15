@@ -1,0 +1,79 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "aic": 40.44960919645943,
+      "bic": 44.424927399342636,
+      "df": 8.198110305604615,
+      "loglik": -12.026694292625098,
+      "mod": "H₀"
+    },
+    {
+      "aic": 44.139191902104756,
+      "bic": 48.492113278449054,
+      "df": 8.976823432401645,
+      "loglik": -13.092772518650733,
+      "mod": "H₁"
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "1 observations omitted due to missing values."
+    },
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "26 observations with 12 events."
+    },
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "Frailty based on G."
+    }
+  ],
+  "name": "summaryTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "mod",
+        "title": "Model",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "loglik",
+        "title": "Log Lik.",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "df",
+        "title": "df",
+        "type": "number"
+      },
+      {
+        "format": "dp:3",
+        "name": "aic",
+        "title": "AIC",
+        "type": "number"
+      },
+      {
+        "format": "dp:3",
+        "name": "bic",
+        "title": "BIC",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Cox Proportional Hazards Summary Table"
+}

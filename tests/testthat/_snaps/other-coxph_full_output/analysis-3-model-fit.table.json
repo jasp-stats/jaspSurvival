@@ -1,0 +1,43 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "concordanceEstimate": 0.5,
+      "concordanceSe": 0,
+      "mod": "H₀"
+    },
+    {
+      "concordanceEstimate": 0.7272727272727273,
+      "concordanceSe": 0.08017428215347244,
+      "mod": "H₁"
+    }
+  ],
+  "footnotes": [],
+  "name": "modelFitTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "mod",
+        "title": "Model",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "concordanceEstimate",
+        "overTitle": "Concordance",
+        "title": "Estimate",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "concordanceSe",
+        "overTitle": "Concordance",
+        "title": "Standard Error",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Model Fit Summary Table"
+}

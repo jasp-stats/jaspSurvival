@@ -1,0 +1,54 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "chiSqr": 3.396388698977601,
+      "df": 1,
+      "p": 0.06533932204050513,
+      "test": "Log-rank (Mantel-Haenszel)"
+    },
+    {
+      "chiSqr": 2.7792795447517733,
+      "df": 1,
+      "p": 0.0954911154064931,
+      "test": "Peto and Peto"
+    },
+    {
+      "chiSqr": 2.7792795447517733,
+      "df": 1,
+      "p": 0.0954911154064931,
+      "test": "Flemming-Harrington"
+    }
+  ],
+  "footnotes": [],
+  "name": "testsTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "test",
+        "title": "Test",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "chiSqr",
+        "title": "Chi Square",
+        "type": "number"
+      },
+      {
+        "name": "df",
+        "title": "df",
+        "type": "integer"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "p",
+        "title": "p",
+        "type": "pvalue"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Tests Table"
+}

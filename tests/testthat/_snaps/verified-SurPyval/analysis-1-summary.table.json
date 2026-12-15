@@ -1,0 +1,46 @@
+{
+  "casesAcrossColumns": false,
+  "citation": [
+    "ReliaGrowR (0.7): Reliability Growth Analysis and Repairable Systems Modeling. https://doi.org/10.32614/CRAN.package.ReliaGrowR"
+  ],
+  "data": [
+    {
+      "aic": 19.364682453309683,
+      "bic": 18.137271175549458,
+      "df": 2,
+      "logLik": -7.682341226654842
+    }
+  ],
+  "footnotes": [],
+  "name": "summaryTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "format": "sf:4;dp:3",
+        "name": "logLik",
+        "title": "Log Lik.",
+        "type": "number"
+      },
+      {
+        "name": "df",
+        "title": "df",
+        "type": "integer"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "aic",
+        "title": "AIC",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "bic",
+        "title": "BIC",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Model Summary"
+}

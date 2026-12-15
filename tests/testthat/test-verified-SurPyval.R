@@ -14,23 +14,25 @@ test_that("RecurrentEventAnalysis (analysis 1) results match", {
   set.seed(1)
   results <- jaspTools::runAnalysis("RecurrentEventAnalysis", dataset, opts)
 
-  table <- results[["results"]][["coefficientsTable"]][["data"]]
-  jaspTools::expect_equal_tables(table,
-    list(0.0567437293703143, 0.00520919361967581, "lambda", 0.0691394540659769,
-     0.618109261803914, 1.71730903815359, 1.18266640574051, "beta",
-     0.326809037084547, 2.49364513797738))
+  snapshotTableNode <- results[["results"]][["coefficientsTable"]]
+  table <- snapshotTableNode[["data"]]
+  jaspTools::expect_snapshot_table(snapshotTableNode, "analysis-1-coefficients")
 
-  table <- results[["results"]][["cumulativeEventsTable"]][["data"]]
-  jaspTools::expect_equal_tables(table,
-    list(32.0000000001989, 22.6296256371682, 45.250417149228))
+  # The fitted confidence bounds differ slightly on macOS.
+  confidenceBounds <- if (Sys.info()[["sysname"]] == "Darwin")
+    list(at1.lower1 = c(atol = 1e-6), at1.upper1 = c(atol = 1e-6))
 
-  table <- results[["results"]][["eventIntensityTable"]][["data"]]
-  jaspTools::expect_equal_tables(table,
-    list(1.37384723053141, 0.82574652959289, 2.28575736645164))
+  snapshotTableNode <- results[["results"]][["cumulativeEventsTable"]]
+  table <- snapshotTableNode[["data"]]
+  jaspTools::expect_snapshot_table(snapshotTableNode, "analysis-1-cumulative-events", columns = confidenceBounds)
 
-  table <- results[["results"]][["summaryTable"]][["data"]]
-  jaspTools::expect_equal_tables(table,
-    list(19.3646824533097, 18.1372711755495, 2, -7.68234122665484))
+  snapshotTableNode <- results[["results"]][["eventIntensityTable"]]
+  table <- snapshotTableNode[["data"]]
+  jaspTools::expect_snapshot_table(snapshotTableNode, "analysis-1-event-intensity", columns = confidenceBounds)
+
+  snapshotTableNode <- results[["results"]][["summaryTable"]]
+  table <- snapshotTableNode[["data"]]
+  jaspTools::expect_snapshot_table(snapshotTableNode, "analysis-1-summary")
 
 })
 
@@ -45,27 +47,25 @@ test_that("RecurrentEventAnalysis (analysis 2) results match", {
   set.seed(1)
   results <- jaspTools::runAnalysis("RecurrentEventAnalysis", dataset, opts)
 
-  table <- results[["results"]][["coefficientsTable"]][["data"]]
-  jaspTools::expect_equal_tables(table,
-    list(-1.17719843728017, -2.08986962524394, "a", 0.465657121846525,
-     -0.264527249316398, 0.0419647408403258, 0.00865582033849799,
-     "b", 0.0169946594756661, 0.0752736613421536))
+  snapshotTableNode <- results[["results"]][["coefficientsTable"]]
+  table <- snapshotTableNode[["data"]]
+  jaspTools::expect_snapshot_table(snapshotTableNode, "analysis-2-coefficients")
 
-  table <- results[["results"]][["cumulativeEventsTable"]][["data"]]
-  jaspTools::expect_equal_tables(table,
-    list(32.0000964800744, 22.6297076701509, 45.250525974967))
+  snapshotTableNode <- results[["results"]][["cumulativeEventsTable"]]
+  table <- snapshotTableNode[["data"]]
+  jaspTools::expect_snapshot_table(snapshotTableNode, "analysis-2-cumulative-events")
 
-  table <- results[["results"]][["eventIntensityTable"]][["data"]]
-  jaspTools::expect_equal_tables(table,
-    list(1.65101656191601, 0.907460628847199, 3.00382804616413))
+  snapshotTableNode <- results[["results"]][["eventIntensityTable"]]
+  table <- snapshotTableNode[["data"]]
+  jaspTools::expect_snapshot_table(snapshotTableNode, "analysis-2-event-intensity")
 
-  table <- results[["results"]][["instantaneousMeanTimeBetweenEventsTable"]][["data"]]
-  jaspTools::expect_equal_tables(table,
-    list(0.605687443158958, 0.332908536917416, 1.1019761830002))
+  snapshotTableNode <- results[["results"]][["instantaneousMeanTimeBetweenEventsTable"]]
+  table <- snapshotTableNode[["data"]]
+  jaspTools::expect_snapshot_table(snapshotTableNode, "analysis-2-instantaneous-mean-time-between-events")
 
-  table <- results[["results"]][["summaryTable"]][["data"]]
-  jaspTools::expect_equal_tables(table,
-    list(19.7047626993898, 18.4773514216296, 2, -7.85238134969492))
+  snapshotTableNode <- results[["results"]][["summaryTable"]]
+  table <- snapshotTableNode[["data"]]
+  jaspTools::expect_snapshot_table(snapshotTableNode, "analysis-2-summary")
 
 })
 

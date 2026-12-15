@@ -1,0 +1,40 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "at1.estimate": 32.00000000019885,
+      "at1.lower1": 22.629625637168235,
+      "at1.upper1": 45.25041714922797
+    }
+  ],
+  "footnotes": [],
+  "name": "cumulativeEventsTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "format": "sf:4;dp:3",
+        "name": "at1.estimate",
+        "overTitle": "Cumulative Events (Time: 40)",
+        "title": "Estimate",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "at1.lower1",
+        "overTitle": "Cumulative Events (Time: 40)",
+        "title": "Lower 95%",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "at1.upper1",
+        "overTitle": "Cumulative Events (Time: 40)",
+        "title": "Upper 95%",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Cumulative Events"
+}

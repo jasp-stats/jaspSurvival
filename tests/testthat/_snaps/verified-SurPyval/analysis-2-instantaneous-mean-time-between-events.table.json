@@ -1,0 +1,40 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "at1.estimate": 0.6056874431589582,
+      "at1.lower1": 0.3329085369174161,
+      "at1.upper1": 1.1019761830002022
+    }
+  ],
+  "footnotes": [],
+  "name": "instantaneousMeanTimeBetweenEventsTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "format": "sf:4;dp:3",
+        "name": "at1.estimate",
+        "overTitle": "Instantaneous Mean Time Between Events (Time: 40)",
+        "title": "Estimate",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "at1.lower1",
+        "overTitle": "Instantaneous Mean Time Between Events (Time: 40)",
+        "title": "Lower 95%",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "at1.upper1",
+        "overTitle": "Instantaneous Mean Time Between Events (Time: 40)",
+        "title": "Upper 95%",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Instantaneous Mean Time Between Events"
+}

@@ -1,0 +1,56 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "chisq": 0.69143093228958,
+      "df": 1,
+      "p": 0.405678093672719,
+      "param": "age"
+    },
+    {
+      "chisq": 0.69143093228958,
+      "df": 1,
+      "p": 0.405678093672719,
+      "param": "Global"
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "Tests are performed using the km survival times transformation."
+    }
+  ],
+  "name": "proportionalHazardsTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "param",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "chisq",
+        "title": "Chi Square",
+        "type": "number"
+      },
+      {
+        "name": "df",
+        "title": "df",
+        "type": "integer"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "p",
+        "title": "p",
+        "type": "pvalue"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Proporational Hazards Assumption Test Table"
+}

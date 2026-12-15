@@ -1,0 +1,99 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "coefficient": "shape",
+      "est": 4.291582223010495,
+      "lower": 3.263591792659167,
+      "pValue": "",
+      "se": 0.5995781511057569,
+      "upper": 5.643376729371238,
+      "z": ""
+    },
+    {
+      "coefficient": "scale",
+      "est": 58.984868696531386,
+      "lower": 3.519928577577951,
+      "pValue": "",
+      "se": 84.83264146328108,
+      "upper": 988.4333327982127,
+      "z": ""
+    },
+    {
+      "coefficient": "Reciprocal(stress_K)",
+      "est": 1861.6186657277906,
+      "lower": 713.1331136252668,
+      "pValue": 0.001488218071584527,
+      "se": 585.9727837662485,
+      "upper": 3010.104217830314,
+      "z": 3.1769712131722696
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "P-values are based on a Wald test."
+    },
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "Regression coefficients for scale act on its log link."
+    }
+  ],
+  "name": "coefficientsTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "coefficient",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "est",
+        "title": "Estimate",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "se",
+        "title": "Standard Error",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "lower",
+        "overTitle": "95% CI",
+        "title": "Lower",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "upper",
+        "overTitle": "95% CI",
+        "title": "Upper",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "z",
+        "title": "z",
+        "type": "number"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "pValue",
+        "title": "p",
+        "type": "pvalue"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Coefficients Summary"
+}

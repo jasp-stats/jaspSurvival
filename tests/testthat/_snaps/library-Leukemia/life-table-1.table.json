@@ -1,0 +1,119 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "atRisk": 11,
+      "events": 1,
+      "lowerCI": 0.7541338450815255,
+      "standardError": 0.08667841720414475,
+      "survival": 0.9090909090909091,
+      "time": 9,
+      "upperCI": 1
+    },
+    {
+      "atRisk": 10,
+      "events": 1,
+      "lowerCI": 0.6192489873993635,
+      "standardError": 0.11629129983033294,
+      "survival": 0.8181818181818181,
+      "time": 13,
+      "upperCI": 1
+    },
+    {
+      "atRisk": 8,
+      "events": 1,
+      "lowerCI": 0.48842628742212846,
+      "standardError": 0.13966497055722782,
+      "survival": 0.7159090909090908,
+      "time": 18,
+      "upperCI": 1
+    },
+    {
+      "atRisk": 7,
+      "events": 1,
+      "lowerCI": 0.37686705950167976,
+      "standardError": 0.152632331027312,
+      "survival": 0.6136363636363635,
+      "time": 23,
+      "upperCI": 0.9991576002284727
+    },
+    {
+      "atRisk": 5,
+      "events": 1,
+      "lowerCI": 0.2548599511993173,
+      "standardError": 0.1641932672211358,
+      "survival": 0.49090909090909085,
+      "time": 31,
+      "upperCI": 0.9455849552004292
+    },
+    {
+      "atRisk": 4,
+      "events": 1,
+      "lowerCI": 0.15487711789719105,
+      "standardError": 0.1626688858270948,
+      "survival": 0.36818181818181817,
+      "time": 34,
+      "upperCI": 0.8752606781439076
+    },
+    {
+      "atRisk": 2,
+      "events": 1,
+      "lowerCI": 0.03591789848918526,
+      "standardError": 0.15349274578629368,
+      "survival": 0.18409090909090908,
+      "time": 48,
+      "upperCI": 0.943525769474552
+    }
+  ],
+  "footnotes": [],
+  "name": "LifeTableContainer_table1",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "format": "sf:4;dp:3",
+        "name": "time",
+        "title": "Time",
+        "type": "number"
+      },
+      {
+        "name": "atRisk",
+        "title": "At Risk",
+        "type": "integer"
+      },
+      {
+        "name": "events",
+        "title": "Events",
+        "type": "integer"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "survival",
+        "title": "Survival",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "standardError",
+        "title": "Standard Error",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "lowerCI",
+        "overTitle": "95% CI",
+        "title": "Lower",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "upperCI",
+        "overTitle": "95% CI",
+        "title": "Upper",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "x=Maintained"
+}
