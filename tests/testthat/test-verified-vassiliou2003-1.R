@@ -22,7 +22,9 @@ test_that("ParametricSurvivalAnalysis results match", {
 
   snapshotTableNode <- results[["results"]][["coefficientsTable"]]
   table <- snapshotTableNode[["data"]]
-  jaspTools::expect_snapshot_table(snapshotTableNode, "coefficients")
+  # The fitted scale SE differs by up to 2.3e-8 relative on Ubuntu.
+  jaspTools::expect_snapshot_table(snapshotTableNode, "coefficients",
+    columns = list(se = list(rtol = 5e-8)))
 
   snapshotTableNode <- results[["results"]][["modelEquations"]]
   table <- snapshotTableNode[["data"]]
