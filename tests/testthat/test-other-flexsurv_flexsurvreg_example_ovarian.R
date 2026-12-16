@@ -6,7 +6,7 @@ context("Other: flexsurv_flexsurvreg_example_ovarian")
 test_that("ParametricSurvivalAnalysis results match", {
 
   # Load from JASP example file
-  jaspFile <- testthat::test_path("jaspfiles", "other", "flexsurv_flexsurvreg_example_ovarian.jasp")
+  jaspFile <- jaspTools::examplePath("flexsurv_flexsurvreg_example_ovarian.jasp", source = "other")
   opts <- jaspTools::analysisOptions(jaspFile)
   dataset <- jaspTools::extractDatasetFromJASPFile(jaspFile)
 

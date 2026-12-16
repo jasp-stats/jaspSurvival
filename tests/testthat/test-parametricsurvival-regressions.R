@@ -2,7 +2,7 @@
 # Population anchors also reproduce the independent PR 30 review (19 Oct 2026):
 # https://claude.ai/artifact/EHzskkZn7dL7wfedcUbPci, finding 8.
 .parametricReviewCase <- function(weighted = FALSE) {
-  file <- testthat::test_path("jaspfiles", "other", "flexsurv-lung.jasp")
+  file <- jaspTools::examplePath("flexsurv-lung.jasp", source = "other")
   options <- jaspTools::analysisOptions(file)[[1L]]
   options[["analysisType"]] <- "parametric"
   options[["timeToEvent"]] <- "time"

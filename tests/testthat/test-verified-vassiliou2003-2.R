@@ -12,7 +12,7 @@ context("Verified: vassiliou2003-2")
 test_that("ParametricSurvivalAnalysis results match", {
 
   # Load from JASP example file
-  jaspFile <- testthat::test_path("jaspfiles", "verified", "vassiliou2003-2.jasp")
+  jaspFile <- jaspTools::examplePath("vassiliou2003-2.jasp", source = "verified")
   opts <- jaspTools::analysisOptions(jaspFile)
   dataset <- jaspTools::extractDatasetFromJASPFile(jaspFile)
 
