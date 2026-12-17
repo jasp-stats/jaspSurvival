@@ -95,7 +95,7 @@ test_that("Sharper split starts preserve censoring probabilities and other compo
 })
 
 test_that("Default sharper starts recover the compact component in the lung example", {
-  jaspFile <- testthat::test_path("jaspfiles", "other", "parametric_mixture.jasp")
+  jaspFile <- jaspTools::examplePath("parametric_mixture.jasp", source = "other")
   options <- jaspTools::analysisOptions(jaspFile)[[1]]
   options[["mixtureStartTails"]] <- TRUE
   options[["mixtureStartMembershipProbabilities"]] <- "0.95, 0.99"

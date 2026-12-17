@@ -6,7 +6,7 @@ context("Verified: SurPyval")
 test_that("RecurrentEventAnalysis (analysis 1) results match", {
 
   # Load from JASP example file
-  jaspFile <- testthat::test_path("jaspfiles", "verified", "SurPyval.jasp")
+  jaspFile <- jaspTools::examplePath("SurPyval.jasp", source = "verified")
   opts <- jaspTools::analysisOptions(jaspFile)[[1]]
   dataset <- jaspTools::extractDatasetFromJASPFile(jaspFile)
 
@@ -39,7 +39,7 @@ test_that("RecurrentEventAnalysis (analysis 1) results match", {
 test_that("RecurrentEventAnalysis (analysis 2) results match", {
 
   # Load from JASP example file
-  jaspFile <- testthat::test_path("jaspfiles", "verified", "SurPyval.jasp")
+  jaspFile <- jaspTools::examplePath("SurPyval.jasp", source = "verified")
   opts <- jaspTools::analysisOptions(jaspFile)[[2]]
   dataset <- jaspTools::extractDatasetFromJASPFile(jaspFile)
 

@@ -6,7 +6,7 @@ context("Other: coxph_full_output")
 test_that("SemiParametricSurvivalAnalysis (analysis 1) results match", {
 
   # Load from JASP example file
-  jaspFile <- testthat::test_path("jaspfiles", "other", "coxph_full_output.jasp")
+  jaspFile <- jaspTools::examplePath("coxph_full_output.jasp", source = "other")
   opts <- jaspTools::analysisOptions(jaspFile)[[1]]
   dataset <- jaspTools::extractDatasetFromJASPFile(jaspFile)
 
@@ -31,7 +31,7 @@ test_that("SemiParametricSurvivalAnalysis (analysis 1) results match", {
 test_that("SemiParametricSurvivalAnalysis (analysis 2) results match", {
 
   # Load from JASP example file
-  jaspFile <- testthat::test_path("jaspfiles", "other", "coxph_full_output.jasp")
+  jaspFile <- jaspTools::examplePath("coxph_full_output.jasp", source = "other")
   opts <- jaspTools::analysisOptions(jaspFile)[[2]]
   dataset <- jaspTools::extractDatasetFromJASPFile(jaspFile)
 
@@ -92,7 +92,7 @@ test_that("SemiParametricSurvivalAnalysis (analysis 2) results match", {
 test_that("SemiParametricSurvivalAnalysis (analysis 3) results match", {
 
   # Load from JASP example file
-  jaspFile <- testthat::test_path("jaspfiles", "other", "coxph_full_output.jasp")
+  jaspFile <- jaspTools::examplePath("coxph_full_output.jasp", source = "other")
   opts <- jaspTools::analysisOptions(jaspFile)[[3]]
   dataset <- jaspTools::extractDatasetFromJASPFile(jaspFile)
 
@@ -153,7 +153,7 @@ test_that("SemiParametricSurvivalAnalysis (analysis 3) results match", {
 test_that("SemiParametricSurvivalAnalysis (analysis 4) results match", {
 
   # Load from JASP example file
-  jaspFile <- testthat::test_path("jaspfiles", "other", "coxph_full_output.jasp")
+  jaspFile <- jaspTools::examplePath("coxph_full_output.jasp", source = "other")
   opts <- jaspTools::analysisOptions(jaspFile)[[4]]
   dataset <- jaspTools::extractDatasetFromJASPFile(jaspFile)
 

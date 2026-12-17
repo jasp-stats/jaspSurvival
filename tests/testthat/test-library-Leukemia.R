@@ -6,7 +6,7 @@ context("Library: Leukemia")
 test_that("NonParametricSurvivalAnalysis results match", {
 
   # Load from JASP example file
-  jaspFile <- testthat::test_path("..", "..", "inst", "examples", "Leukemia.jasp")
+  jaspFile <- jaspTools::examplePath("Leukemia.jasp", source = "library")
   opts <- jaspTools::analysisOptions(jaspFile)
   dataset <- jaspTools::extractDatasetFromJASPFile(jaspFile)
 

@@ -7,7 +7,7 @@ context("Other: parametric_mixture")
 test_that("ParametricMixtureSurvivalAnalysis (analysis 1) results match", {
 
   # Load from JASP example file
-  jaspFile <- testthat::test_path("jaspfiles", "other", "parametric_mixture.jasp")
+  jaspFile <- jaspTools::examplePath("parametric_mixture.jasp", source = "other")
   opts <- jaspTools::analysisOptions(jaspFile)[[1]]
   dataset <- jaspTools::extractDatasetFromJASPFile(jaspFile)
 
@@ -68,7 +68,7 @@ test_that("ParametricMixtureSurvivalAnalysis (analysis 1) results match", {
 test_that("ParametricMixtureSurvivalAnalysis (analysis 2) results match", {
 
   # Load from JASP example file
-  jaspFile <- testthat::test_path("jaspfiles", "other", "parametric_mixture.jasp")
+  jaspFile <- jaspTools::examplePath("parametric_mixture.jasp", source = "other")
   opts <- jaspTools::analysisOptions(jaspFile)[[2]]
   dataset <- jaspTools::extractDatasetFromJASPFile(jaspFile)
 
@@ -224,7 +224,7 @@ test_that("ParametricMixtureSurvivalAnalysis (analysis 2) results match", {
 test_that("ParametricMixtureSurvivalAnalysis (analysis 3) results match", {
 
   # Load from JASP example file
-  jaspFile <- testthat::test_path("jaspfiles", "other", "parametric_mixture.jasp")
+  jaspFile <- jaspTools::examplePath("parametric_mixture.jasp", source = "other")
   opts <- jaspTools::analysisOptions(jaspFile)[[3]]
   dataset <- jaspTools::extractDatasetFromJASPFile(jaspFile)
 

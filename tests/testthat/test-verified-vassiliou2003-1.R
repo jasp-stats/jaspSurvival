@@ -12,7 +12,7 @@ context("Verified: vassiliou2003-1")
 test_that("ParametricSurvivalAnalysis results match", {
 
   # Load from JASP example file
-  jaspFile <- testthat::test_path("jaspfiles", "verified", "vassiliou2003-1.jasp")
+  jaspFile <- jaspTools::examplePath("vassiliou2003-1.jasp", source = "verified")
   opts <- jaspTools::analysisOptions(jaspFile)
   dataset <- jaspTools::extractDatasetFromJASPFile(jaspFile)
 
@@ -22,7 +22,14 @@ test_that("ParametricSurvivalAnalysis results match", {
 
   snapshotTableNode <- results[["results"]][["coefficientsTable"]]
   table <- snapshotTableNode[["data"]]
-  jaspTools::expect_snapshot_table(snapshotTableNode, "coefficients")
+  # Ubuntu's scale SE and confidence limits differ by less than 5e-8
+  # relative. The Wald tail probability amplifies the small change in z.
+  slope <- table[[3L]]
+  expect_equal(slope$z, slope$est / slope$se, tolerance = 1e-10)
+  expect_equal(slope$pValue, 2 * stats::pnorm(-abs(slope$z)), tolerance = 1e-10)
+  jaspTools::expect_snapshot_table(snapshotTableNode, "coefficients",
+    columns = list(se = list(rtol = 5e-8), lower = list(rtol = 1e-7), upper = list(rtol = 1e-7),
+                   z = list(rtol = 3e-8), pValue = list(rtol = 3e-7)))
 
   snapshotTableNode <- results[["results"]][["modelEquations"]]
   table <- snapshotTableNode[["data"]]

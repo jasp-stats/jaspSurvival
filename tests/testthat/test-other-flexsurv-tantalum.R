@@ -6,7 +6,7 @@ context("Other: flexsurv-tantalum")
 test_that("ParametricSurvivalAnalysis (analysis 1) results match", {
 
   # Load from JASP example file
-  jaspFile <- testthat::test_path("jaspfiles", "other", "flexsurv-tantalum.jasp")
+  jaspFile <- jaspTools::examplePath("flexsurv-tantalum.jasp", source = "other")
   opts <- jaspTools::analysisOptions(jaspFile)[[1]]
   dataset <- jaspTools::extractDatasetFromJASPFile(jaspFile)
 
@@ -43,7 +43,7 @@ test_that("ParametricSurvivalAnalysis (analysis 1) results match", {
 test_that("ParametricMixtureSurvivalAnalysis (analysis 2) results match", {
 
   # Load from JASP example file
-  jaspFile <- testthat::test_path("jaspfiles", "other", "flexsurv-tantalum.jasp")
+  jaspFile <- jaspTools::examplePath("flexsurv-tantalum.jasp", source = "other")
   opts <- jaspTools::analysisOptions(jaspFile)[[2]]
   dataset <- jaspTools::extractDatasetFromJASPFile(jaspFile)
 
