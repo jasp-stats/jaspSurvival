@@ -333,7 +333,7 @@
     scale          = gettext("Scale"),
     power          = "log",
     customPower    = "log",
-    customExponent = gettext("Power"),
+    customExponent = gettext("Power transformation"),
     root           = gettext("Root"),
     naturalSpline  = gettext("Natural cubic spline"),
     arrhenius      = gettext("Arrhenius"),

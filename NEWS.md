@@ -1,5 +1,10 @@
 # jaspSurvival Changelog
 
+# jaspSurvival (development version)
+
+## Fixed
+* Disambiguate the power-transformation label from statistical test power so translations can use the appropriate mathematical term.
+
 # jaspSurvival 0.98.2
 ## Fixed
 * Cox frailty summaries report the variance used by the fitted model instead of the optimizer's next proposal.
