@@ -11,7 +11,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "X-Qt-Contexts: true\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"PO-Revision-Date: 2026-12-31 07:42+0000\n"
+"PO-Revision-Date: 2026-12-31 09:26+0000\n"
 "X-Generator: Weblate 2027.1.0.dev0\n"
 
 msgid ""
@@ -329,7 +329,7 @@ msgid "Mixture Components"
 msgstr ""
 
 msgid "Component"
-msgstr ""
+msgstr "Komponent"
 
 msgid "Estimate"
 msgstr "Skattning"
@@ -387,7 +387,7 @@ msgid ""
 msgstr ""
 
 msgid "Distribution"
-msgstr ""
+msgstr "Fördelning"
 
 msgid "Model"
 msgstr "Modell"
@@ -2018,7 +2018,7 @@ msgid "Robust Standard Error"
 msgstr ""
 
 msgid "%.0f%% CI"
-msgstr ""
+msgstr "%.0f%% KI"
 
 msgid "VS-MPR%s"
 msgstr "VS-MPR%s"
