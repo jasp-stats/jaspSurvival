@@ -1,14 +1,18 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2026-11-21 05:53\n"
-"Last-Translator: Automatically generated\n"
-"Language-Team: none\n"
+"Last-Translator: Daniel Nylander "
+"<yeagersthlm2@users.noreply.hosted.weblate.org>\n"
+"Language-Team: Swedish <https://hosted.weblate.org/projects/jasp/"
+"jaspsurvival-r/sv/>\n"
 "Language: sv\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "X-Qt-Contexts: true\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
+"PO-Revision-Date: 2026-12-31 07:42+0000\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
 
 msgid ""
 "An open interval may use negative infinity for its start or positive "
@@ -58,7 +62,7 @@ msgid "Subgroup"
 msgstr ""
 
 msgid "Count"
-msgstr ""
+msgstr "Antal"
 
 msgid "%1$s: non-finite values were exported as missing."
 msgstr ""
@@ -114,7 +118,7 @@ msgid "Full dataset"
 msgstr ""
 
 msgid "Response"
-msgstr ""
+msgstr "Respons"
 
 msgid "Cox-Snell"
 msgstr ""
@@ -153,43 +157,43 @@ msgid "Kaplan-Meier Summary Table"
 msgstr ""
 
 msgid "%s%% CI"
-msgstr ""
+msgstr "%s %% intervall"
 
 msgid "Strata"
 msgstr ""
 
 msgid "N"
-msgstr ""
+msgstr "N"
 
 msgid "Restricted Mean"
 msgstr ""
 
 msgid "Standard Error"
-msgstr ""
+msgstr "Standardfel"
 
 msgid "Median Survival"
 msgstr ""
 
 msgid "Lower"
-msgstr ""
+msgstr "Nedre"
 
 msgid "Upper"
-msgstr ""
+msgstr "Övre"
 
 msgid "Tests Table"
 msgstr ""
 
 msgid "Test"
-msgstr ""
+msgstr "Test"
 
 msgid "Chi Square"
 msgstr ""
 
 msgid "df"
-msgstr ""
+msgstr "fg"
 
 msgid "p"
-msgstr ""
+msgstr "p"
 
 msgid "At least one strata needs to be specified"
 msgstr ""
@@ -328,7 +332,7 @@ msgid "Component"
 msgstr ""
 
 msgid "Estimate"
-msgstr ""
+msgstr "Skattning"
 
 msgid ""
 "Some component means or medians are infinite or could not be evaluated "
@@ -359,10 +363,10 @@ msgid "Mixing probability"
 msgstr ""
 
 msgid "Mean"
-msgstr ""
+msgstr "Medelvärde"
 
 msgid "Median"
-msgstr ""
+msgstr "Median"
 
 msgid "Component %1$i"
 msgstr ""
@@ -371,7 +375,7 @@ msgid "Classified"
 msgstr ""
 
 msgid "Proportion"
-msgstr ""
+msgstr "Andel"
 
 msgid "Mean posterior probability"
 msgstr ""
@@ -386,7 +390,7 @@ msgid "Distribution"
 msgstr ""
 
 msgid "Model"
-msgstr ""
+msgstr "Modell"
 
 msgid "Components"
 msgstr ""
@@ -398,7 +402,7 @@ msgid "Failed Starts"
 msgstr ""
 
 msgid "Replications"
-msgstr ""
+msgstr "Replikat"
 
 msgid "Log Lik."
 msgstr ""
@@ -493,7 +497,7 @@ msgid "Failure Probability"
 msgstr ""
 
 msgid "Density"
-msgstr ""
+msgstr "Täthet"
 
 msgid "Hazard"
 msgstr ""
@@ -597,7 +601,7 @@ msgid "The plot range for %s is outside its fitted transformation's domain."
 msgstr ""
 
 msgid "%1$s%% CI"
-msgstr ""
+msgstr "%1$s %% intervall"
 
 msgid "%1$s%% Lower Bound"
 msgstr ""
@@ -716,13 +720,13 @@ msgid "Predictions"
 msgstr ""
 
 msgid "Observation"
-msgstr ""
+msgstr "Observation"
 
 msgid "%1$s: %2$s"
 msgstr ""
 
 msgid "Note."
-msgstr ""
+msgstr "Anmärkning."
 
 msgid "Some requested quantities are infinite or exceed numerical range."
 msgstr ""
@@ -813,7 +817,7 @@ msgid "Residuals vs. Predictors"
 msgstr ""
 
 msgid "Residuals vs. Predicted"
-msgstr ""
+msgstr "Residualer mot predicerade värden"
 
 msgid "Residual Histogram"
 msgstr ""
@@ -911,7 +915,7 @@ msgid ""
 msgstr ""
 
 msgid "Prediction"
-msgstr ""
+msgstr "Prediktion"
 
 msgid "The prediction value of %1$s is outside its transformation domain."
 msgstr ""
@@ -1169,7 +1173,7 @@ msgid "Kaplan-Meier"
 msgstr ""
 
 msgid "Observed"
-msgstr ""
+msgstr "Observerade"
 
 msgid ""
 "This lifetime summary is not finite or could not be evaluated for the "
@@ -1249,7 +1253,7 @@ msgid "Model fitting"
 msgstr ""
 
 msgid "Model Summary"
-msgstr ""
+msgstr "Modellsammanfattning"
 
 msgid "Sequential Model Comparison"
 msgstr ""
@@ -1261,10 +1265,10 @@ msgid "Coefficients Covariance Matrix"
 msgstr ""
 
 msgid "AIC"
-msgstr ""
+msgstr "AIC"
 
 msgid "BIC"
-msgstr ""
+msgstr "BIC"
 
 msgid "AIC Weight"
 msgstr ""
@@ -1283,7 +1287,7 @@ msgid "Error:"
 msgstr ""
 
 msgid "Warning:"
-msgstr ""
+msgstr "Varning:"
 
 msgid ""
 "Comparisons involving an active spread bound have no likelihood-ratio "
@@ -1299,7 +1303,7 @@ msgid ""
 msgstr ""
 
 msgid "z"
-msgstr ""
+msgstr "z"
 
 msgid "P-values are based on a Wald test."
 msgstr ""
@@ -1754,7 +1758,7 @@ msgid "%1$s, %2$s: non-finite values were exported as missing."
 msgstr ""
 
 msgid "Data Summary"
-msgstr ""
+msgstr "Datasammanfattning"
 
 msgid "Intervals"
 msgstr ""
@@ -1818,7 +1822,7 @@ msgid "Standard Error (Log Time)"
 msgstr ""
 
 msgid "Intercept"
-msgstr ""
+msgstr "Intercept"
 
 msgid "Slope (segment 1)"
 msgstr ""
@@ -1950,7 +1954,7 @@ msgid "The model failed with the following message: %1$s."
 msgstr ""
 
 msgid "Likelihood ratio"
-msgstr ""
+msgstr "Likelihoodkvot"
 
 msgid "Robust Wald"
 msgstr ""
@@ -2005,7 +2009,7 @@ msgid "Frailty Summary Table"
 msgstr ""
 
 msgid "Variance"
-msgstr ""
+msgstr "Varians"
 
 msgid "Cox Proportional Hazards Estimates Table"
 msgstr ""
@@ -2017,7 +2021,7 @@ msgid "%.0f%% CI"
 msgstr ""
 
 msgid "VS-MPR%s"
-msgstr ""
+msgstr "VS-MPR%s"
 
 msgid ""
 "Vovk-Sellke Maximum <em>p</em>-Ratio: Based on the <em>p</em>-value,\n"
