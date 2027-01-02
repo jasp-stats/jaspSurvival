@@ -10,12 +10,12 @@ msgstr ""
 "Language-Team: Swedish <https://hosted.weblate.org/projects/jasp/"
 "jaspsurvival-qml/sv/>\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"PO-Revision-Date: 2027-01-02 09:10+0000\n"
+"PO-Revision-Date: 2027-01-02 09:16+0000\n"
 "X-Generator: Weblate 2027.1.0.dev0\n"
 
 msgctxt "Description|"
 msgid "Survival"
-msgstr ""
+msgstr "Överlevnad"
 
 msgctxt "Description|"
 msgid "Perform analyses of censored time to event data."
@@ -43,7 +43,7 @@ msgstr "Semiparametrisk överlevnadsanalys"
 
 msgctxt "Description|"
 msgid "Parametric"
-msgstr ""
+msgstr "Parametrisk"
 
 msgctxt "Description|"
 msgid "Parametric Survival Analysis"
@@ -51,19 +51,19 @@ msgstr "Parametrisk överlevnadsanalys"
 
 msgctxt "NonParametricSurvivalAnalysis|"
 msgid "Time to Event"
-msgstr ""
+msgstr "Tid till händelse"
 
 msgctxt "NonParametricSurvivalAnalysis|"
 msgid "Event Status"
-msgstr ""
+msgstr "Händelsestatus"
 
 msgctxt "NonParametricSurvivalAnalysis|"
 msgid "Event Indicator"
-msgstr ""
+msgstr "Händelseindikator"
 
 msgctxt "NonParametricSurvivalAnalysis|"
 msgid "Strata"
-msgstr ""
+msgstr "Strata"
 
 msgctxt "NonParametricSurvivalAnalysis|"
 msgid "Weights"
@@ -71,7 +71,7 @@ msgstr ""
 
 msgctxt "NonParametricSurvivalAnalysis|"
 msgid "Censoring summary"
-msgstr ""
+msgstr "Sammanfattning av censurering"
 
 msgctxt "NonParametricSurvivalAnalysis|"
 msgid "Tests"
@@ -79,11 +79,11 @@ msgstr ""
 
 msgctxt "NonParametricSurvivalAnalysis|"
 msgid "Peto and Peto"
-msgstr ""
+msgstr "Peto–Peto"
 
 msgctxt "NonParametricSurvivalAnalysis|"
 msgid "Flemming-Harrington"
-msgstr ""
+msgstr "Fleming–Harrington"
 
 msgctxt "NonParametricSurvivalAnalysis|"
 msgid "Rho"
@@ -102,7 +102,7 @@ msgstr ""
 
 msgctxt "NonParametricSurvivalAnalysis|"
 msgid "Steps type"
-msgstr ""
+msgstr "Intervalltyp"
 
 msgctxt "NonParametricSurvivalAnalysis|"
 msgid "Default"
@@ -110,7 +110,7 @@ msgstr ""
 
 msgctxt "NonParametricSurvivalAnalysis|"
 msgid "Quantilies"
-msgstr ""
+msgstr "Kvantiler"
 
 msgctxt "NonParametricSurvivalAnalysis|"
 msgid "Fixed size"
@@ -130,7 +130,7 @@ msgstr ""
 
 msgctxt "NonParametricSurvivalAnalysis|"
 msgid "From"
-msgstr ""
+msgstr "Från"
 
 msgctxt "NonParametricSurvivalAnalysis|"
 msgid "Set the starting time for intervals when using Fixed size steps."
@@ -158,11 +158,11 @@ msgstr "Den här analysen utför en parametrisk överlevnadsanalys."
 
 msgctxt "ParametricSurvivalAnalysis|"
 msgid "Interval Start"
-msgstr ""
+msgstr "Intervallstart"
 
 msgctxt "ParametricSurvivalAnalysis|"
 msgid "Interval End"
-msgstr ""
+msgstr "Intervallslut"
 
 msgctxt "ParametricSurvivalAnalysis|"
 msgid "Time to Event"
@@ -194,7 +194,7 @@ msgstr ""
 
 msgctxt "ParametricSurvivalAnalysis|"
 msgid "Censoring Type"
-msgstr ""
+msgstr "Censureringstyp"
 
 msgctxt "ParametricSurvivalAnalysis|"
 msgid ""
@@ -340,7 +340,7 @@ msgstr ""
 
 msgctxt "ParametricSurvivalAnalysis|"
 msgid "Include confidence intervals for the coefficients."
-msgstr ""
+msgstr "Ta med konfidensintervall för koefficienterna."
 
 msgctxt "ParametricSurvivalAnalysis|"
 msgid "Set the confidence level for the confidence intervals."
@@ -370,7 +370,7 @@ msgstr ""
 
 msgctxt "ParametricSurvivalAnalysis|"
 msgid "Survival Time"
-msgstr ""
+msgstr "Överlevnadstid"
 
 msgctxt "ParametricSurvivalAnalysis|"
 msgid "Table"
@@ -497,7 +497,7 @@ msgstr "Detaljerat"
 
 msgctxt "ParametricSurvivalAnalysis|"
 msgid "Survival Probability"
-msgstr ""
+msgstr "Överlevnadssannolikhet"
 
 msgctxt "ParametricSurvivalAnalysis|"
 msgid "Include a table with the predicted survival probabilities."
@@ -541,7 +541,7 @@ msgstr "Som händelsesannolikhet"
 
 msgctxt "ParametricSurvivalAnalysis|"
 msgid "Hazard"
-msgstr ""
+msgstr "Riskintensitet"
 
 msgctxt "ParametricSurvivalAnalysis|"
 msgid "Include a table with the predicted hazard estimates."
@@ -553,7 +553,7 @@ msgstr "Ta med ett diagram med den predikterade riskintensiteten."
 
 msgctxt "ParametricSurvivalAnalysis|"
 msgid "Cumulative Hazard"
-msgstr ""
+msgstr "Kumulativ riskintensitet"
 
 msgctxt "ParametricSurvivalAnalysis|"
 msgid "Include a table with the predicted cumulative hazard estimates."
@@ -565,7 +565,7 @@ msgstr "Ta med ett diagram med den predikterade kumulativa riskintensiteten."
 
 msgctxt "ParametricSurvivalAnalysis|"
 msgid "Restricted Mean Survival Time"
-msgstr ""
+msgstr "Begränsad medelöverlevnadstid"
 
 msgctxt "ParametricSurvivalAnalysis|"
 msgid "Include a table with the restricted mean survival time estimates."
@@ -601,15 +601,15 @@ msgstr ""
 
 msgctxt "ParametricSurvivalAnalysis|"
 msgid "Residuals vs. time"
-msgstr ""
+msgstr "Residualer mot tid"
 
 msgctxt "ParametricSurvivalAnalysis|"
 msgid "Residuals vs. predictors"
-msgstr ""
+msgstr "Residualer mot prediktorer"
 
 msgctxt "ParametricSurvivalAnalysis|"
 msgid "Residuals vs. predicted survival"
-msgstr ""
+msgstr "Residualer mot predikterad överlevnad"
 
 msgctxt "ParametricSurvivalAnalysis|"
 msgid "Plot residuals versus predicted survival probabilities."
@@ -617,7 +617,7 @@ msgstr "Visa residualer mot predikterade överlevnadssannolikheter."
 
 msgctxt "ParametricSurvivalAnalysis|"
 msgid "Residuals histogram"
-msgstr ""
+msgstr "Residualhistogram"
 
 msgctxt "ParametricSurvivalAnalysis|"
 msgid "Display a histogram of residuals to assess their distribution."
@@ -637,11 +637,11 @@ msgstr ""
 
 msgctxt "ParametricSurvivalAnalysis|"
 msgid "Cox-Snell"
-msgstr ""
+msgstr "Cox–Snell"
 
 msgctxt "ParametricSurvivalAnalysis|"
 msgid "Probability plot"
-msgstr ""
+msgstr "Sannolikhetsdiagram"
 
 msgctxt "ParametricSurvivalAnalysis|"
 msgid "Canvas"
@@ -685,7 +685,7 @@ msgstr "Ange konfidensnivån för sannolikhetsdiagrammets konfidensintervall."
 
 msgctxt "ParametricSurvivalAnalysis|"
 msgid "Grid"
-msgstr ""
+msgstr "Rutnät"
 
 msgctxt "ParametricSurvivalAnalysis|"
 msgid "Display probability-paper grid lines."
@@ -900,7 +900,7 @@ msgstr ""
 
 msgctxt "SemiParametricSurvivalAnalysis|"
 msgid "REML"
-msgstr ""
+msgstr "REML"
 
 msgctxt "SemiParametricSurvivalAnalysis|"
 msgid "Df"
@@ -944,7 +944,7 @@ msgstr "Pröva alla parametrar i H₁-modellen."
 
 msgctxt "SemiParametricSurvivalAnalysis|"
 msgid "Likelihood ratio"
-msgstr ""
+msgstr "Likelihoodkvot"
 
 msgctxt "SemiParametricSurvivalAnalysis|"
 msgid "Include the Likelihood Ratio Test in the model summary."
@@ -968,7 +968,7 @@ msgstr "Visa de skattade koefficienterna i modellens utdata."
 
 msgctxt "SemiParametricSurvivalAnalysis|"
 msgid "Vovk-Sellke maximum p-ratio"
-msgstr ""
+msgstr "Vovk–Sellkes maximala p-kvot"
 
 msgctxt "SemiParametricSurvivalAnalysis|"
 msgid "Include the Vovk-Sellke maximum p-ratio for each coefficient."
@@ -1018,7 +1018,7 @@ msgstr ""
 
 msgctxt "SemiParametricSurvivalAnalysis|"
 msgid "Transformation"
-msgstr ""
+msgstr "Transformering"
 
 msgctxt "SemiParametricSurvivalAnalysis|"
 msgid "KM"
@@ -1070,7 +1070,7 @@ msgstr ""
 
 msgctxt "SemiParametricSurvivalAnalysis|"
 msgid "Score"
-msgstr ""
+msgstr "Score"
 
 msgctxt "SemiParametricSurvivalAnalysis|"
 msgid "Schoenfeld"
@@ -1214,12 +1214,16 @@ msgid ""
 "Choose the variable that indicates the event status, specifying whether each "
 "observation is an event or censored."
 msgstr ""
+"Välj den variabel som anger om varje observation avser en händelse eller är "
+"censurerad."
 
 msgctxt "NonParametricSurvivalAnalysis|"
 msgid ""
 "Specify the value in the Event Status variable that indicates the occurrence "
 "of the event."
 msgstr ""
+"Ange det värde i variabeln ”Händelsestatus” som betyder att händelsen har "
+"inträffat."
 
 msgctxt "NonParametricSurvivalAnalysis|"
 msgid ""
@@ -1234,16 +1238,20 @@ msgid ""
 "Select a variable for case weights, weighting each observation accordingly "
 "in the model."
 msgstr ""
+"Välj en variabel för observationsvikter. Varje observation viktas enligt "
+"variabelns värde i modellen."
 
 msgctxt "NonParametricSurvivalAnalysis|"
 msgid ""
 "Create a summary table with information about the censoring status of the "
 "data."
 msgstr ""
+"Skapa en sammanfattningstabell med information om observationernas "
+"censureringsstatus."
 
 msgctxt "NonParametricSurvivalAnalysis|"
 msgid "Log-rank (Mantel-Haenszel)"
-msgstr ""
+msgstr "Logrank (Mantel–Haenszel)"
 
 msgctxt "NonParametricSurvivalAnalysis|"
 msgid ""
@@ -1548,6 +1556,8 @@ msgid ""
 "Plot residuals versus predictors to assess model fit. Available when model "
 "terms are specified."
 msgstr ""
+"Visa residualer mot prediktorer för att bedöma modellanpassningen. Finns när "
+"modelltermer har angetts."
 
 msgctxt "ParametricSurvivalAnalysis|"
 msgid ""
