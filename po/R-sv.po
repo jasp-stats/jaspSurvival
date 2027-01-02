@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2027-01-02 05:52\n"
-"PO-Revision-Date: 2027-01-02 11:21+0000\n"
+"PO-Revision-Date: 2027-01-02 11:28+0000\n"
 "Last-Translator: Daniel Nylander "
 "<yeagersthlm2@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Swedish <https://hosted.weblate.org/projects/jasp/"
@@ -434,7 +434,7 @@ msgstr ""
 "nära 1 anger låg osäkerhet i tilldelningarna)."
 
 msgid "Distribution"
-msgstr "Fördelning"
+msgstr "Värde"
 
 msgid "Model"
 msgstr "Modell"
