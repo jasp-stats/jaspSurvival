@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2027-01-02 05:52\n"
-"PO-Revision-Date: 2027-01-02 11:28+0000\n"
+"PO-Revision-Date: 2027-01-02 11:38+0000\n"
 "Last-Translator: Daniel Nylander "
 "<yeagersthlm2@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Swedish <https://hosted.weblate.org/projects/jasp/"
@@ -161,7 +161,7 @@ msgid "Kaplan-Meier Summary Table"
 msgstr "Sammanfattningstabell för Kaplan–Meier"
 
 msgid "%s%% CI"
-msgstr "%s %% KI"
+msgstr "%s %% intervall"
 
 msgid "Strata"
 msgstr "Strata"
@@ -173,7 +173,7 @@ msgid "Restricted Mean"
 msgstr "Begränsad medelöverlevnadstid"
 
 msgid "Standard Error"
-msgstr "Standardfel"
+msgstr "Medelfel"
 
 msgid "Median Survival"
 msgstr "Medianöverlevnad"
@@ -434,7 +434,7 @@ msgstr ""
 "nära 1 anger låg osäkerhet i tilldelningarna)."
 
 msgid "Distribution"
-msgstr "Värde"
+msgstr "Fördelning"
 
 msgid "Model"
 msgstr "Modell"
@@ -1375,7 +1375,7 @@ msgid "Kaplan-Meier"
 msgstr "Kaplan–Meier"
 
 msgid "Observed"
-msgstr "Observerade"
+msgstr "Observerat"
 
 msgid ""
 "This lifetime summary is not finite or could not be evaluated for the "
@@ -1512,7 +1512,7 @@ msgid "BIC Weight"
 msgstr "BIC-vikt"
 
 msgid "Rank"
-msgstr "Rang"
+msgstr "Rangbaserad"
 
 msgid ""
 "Models cannot be compared because they are fitted to different datasets."
