@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2027-01-02 05:52\n"
-"PO-Revision-Date: 2027-01-02 10:47+0000\n"
+"PO-Revision-Date: 2027-01-02 11:21+0000\n"
 "Last-Translator: Daniel Nylander "
 "<yeagersthlm2@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Swedish <https://hosted.weblate.org/projects/jasp/"
@@ -179,7 +179,7 @@ msgid "Median Survival"
 msgstr "Medianöverlevnad"
 
 msgid "Lower"
-msgstr "Undre"
+msgstr "Nedre"
 
 msgid "Upper"
 msgstr "Övre"
@@ -834,7 +834,7 @@ msgid "%1$s: %2$s"
 msgstr "%1$s: %2$s"
 
 msgid "Note."
-msgstr "Anmärkning."
+msgstr "Anm."
 
 msgid "Some requested quantities are infinite or exceed numerical range."
 msgstr ""
@@ -1888,7 +1888,7 @@ msgid "Scale"
 msgstr "Skala"
 
 msgid "Power"
-msgstr "Statistisk styrka"
+msgstr "Teststyrka"
 
 msgid "Root"
 msgstr "Rot"
