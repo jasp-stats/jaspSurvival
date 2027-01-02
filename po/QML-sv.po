@@ -10,7 +10,7 @@ msgstr ""
 "Language-Team: Swedish <https://hosted.weblate.org/projects/jasp/"
 "jaspsurvival-qml/sv/>\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"PO-Revision-Date: 2027-01-02 09:53+0000\n"
+"PO-Revision-Date: 2027-01-02 09:56+0000\n"
 "X-Generator: Weblate 2027.1.0.dev0\n"
 
 msgctxt "Description|"
@@ -27,7 +27,7 @@ msgstr "Klassisk"
 
 msgctxt "Description|"
 msgid "Non-parametric"
-msgstr ""
+msgstr "Icke-parametrisk"
 
 msgctxt "Description|"
 msgid "Non-parametric Survival Analysis"
@@ -67,7 +67,7 @@ msgstr "Strata"
 
 msgctxt "NonParametricSurvivalAnalysis|"
 msgid "Weights"
-msgstr ""
+msgstr "Vikter"
 
 msgctxt "NonParametricSurvivalAnalysis|"
 msgid "Censoring summary"
@@ -75,7 +75,7 @@ msgstr "Sammanfattning av censurering"
 
 msgctxt "NonParametricSurvivalAnalysis|"
 msgid "Tests"
-msgstr ""
+msgstr "Test"
 
 msgctxt "NonParametricSurvivalAnalysis|"
 msgid "Peto and Peto"
@@ -106,7 +106,7 @@ msgstr "Intervalltyp"
 
 msgctxt "NonParametricSurvivalAnalysis|"
 msgid "Default"
-msgstr ""
+msgstr "Standard"
 
 msgctxt "NonParametricSurvivalAnalysis|"
 msgid "Quantilies"
@@ -118,7 +118,7 @@ msgstr "Fast längd"
 
 msgctxt "NonParametricSurvivalAnalysis|"
 msgid "Number"
-msgstr ""
+msgstr "Antal"
 
 msgctxt "NonParametricSurvivalAnalysis|"
 msgid "Specify the number of intervals when using Quantiles as the steps type."
@@ -126,7 +126,7 @@ msgstr "Ange antalet kvantilnivåer för överlevnadstabellen."
 
 msgctxt "NonParametricSurvivalAnalysis|"
 msgid "Round steps"
-msgstr ""
+msgstr "Avrunda steg"
 
 msgctxt "NonParametricSurvivalAnalysis|"
 msgid "From"
@@ -138,7 +138,7 @@ msgstr "Ange starttiden för intervallen när intervalltypen är ”Fast längd�
 
 msgctxt "NonParametricSurvivalAnalysis|"
 msgid "Size"
-msgstr ""
+msgstr "Storlek"
 
 msgctxt "NonParametricSurvivalAnalysis|"
 msgid "Define the size of each interval when using Fixed size steps."
@@ -178,19 +178,19 @@ msgstr "Händelseindikator"
 
 msgctxt "ParametricSurvivalAnalysis|"
 msgid "Covariates"
-msgstr ""
+msgstr "Kovariater"
 
 msgctxt "ParametricSurvivalAnalysis|"
 msgid "Factors"
-msgstr ""
+msgstr "Faktorer"
 
 msgctxt "ParametricSurvivalAnalysis|"
 msgid "Weights"
-msgstr ""
+msgstr "Vikter"
 
 msgctxt "ParametricSurvivalAnalysis|"
 msgid "Subgroup"
-msgstr ""
+msgstr "Undergrupp"
 
 msgctxt "ParametricSurvivalAnalysis|"
 msgid "Censoring Type"
@@ -204,15 +204,15 @@ msgstr "Ange högercensurering, intervallcensurering eller fördröjt inträde."
 
 msgctxt "ParametricSurvivalAnalysis|"
 msgid "Right"
-msgstr ""
+msgstr "Till höger"
 
 msgctxt "ParametricSurvivalAnalysis|"
 msgid "Counting"
-msgstr ""
+msgstr "Räkneprocess"
 
 msgctxt "ParametricSurvivalAnalysis|"
 msgid "Interval"
-msgstr ""
+msgstr "Intervall"
 
 msgctxt "ParametricSurvivalAnalysis|"
 msgid "Censoring summary"
@@ -220,15 +220,15 @@ msgstr "Sammanfattning av censurering"
 
 msgctxt "ParametricSurvivalAnalysis|"
 msgid "Distribution"
-msgstr ""
+msgstr "Fördelning"
 
 msgctxt "ParametricSurvivalAnalysis|"
 msgid "Exponential"
-msgstr ""
+msgstr "Exponentiell"
 
 msgctxt "ParametricSurvivalAnalysis|"
 msgid "Gamma"
-msgstr ""
+msgstr "Gammafördelning"
 
 msgctxt "ParametricSurvivalAnalysis|"
 msgid "Generalized F"
@@ -240,23 +240,23 @@ msgstr "Generaliserad gamma"
 
 msgctxt "ParametricSurvivalAnalysis|"
 msgid "Gompertz"
-msgstr ""
+msgstr "Gompertz"
 
 msgctxt "ParametricSurvivalAnalysis|"
 msgid "Log-logistic"
-msgstr ""
+msgstr "Log-logistisk"
 
 msgctxt "ParametricSurvivalAnalysis|"
 msgid "Log-normal"
-msgstr ""
+msgstr "Lognormal"
 
 msgctxt "ParametricSurvivalAnalysis|"
 msgid "Weibull"
-msgstr ""
+msgstr "Weibull"
 
 msgctxt "ParametricSurvivalAnalysis|"
 msgid "All"
-msgstr ""
+msgstr "Alla"
 
 msgctxt "ParametricSurvivalAnalysis|"
 msgid "Best AIC"
@@ -268,11 +268,11 @@ msgstr "Bäst BIC"
 
 msgctxt "ParametricSurvivalAnalysis|"
 msgid "Model"
-msgstr ""
+msgstr "Modell"
 
 msgctxt "ParametricSurvivalAnalysis|"
 msgid "Include intercept"
-msgstr ""
+msgstr "Inkludera intercept"
 
 msgctxt "ParametricSurvivalAnalysis|"
 msgid "Interpret model"
@@ -280,11 +280,11 @@ msgstr "Modelltolkning"
 
 msgctxt "ParametricSurvivalAnalysis|"
 msgid "Statistics"
-msgstr ""
+msgstr "Statistik"
 
 msgctxt "ParametricSurvivalAnalysis|"
 msgid "Model summary"
-msgstr ""
+msgstr "Modellsammanfattning"
 
 msgctxt "ParametricSurvivalAnalysis|"
 msgid "Include a table with information about the model fit."
@@ -300,11 +300,11 @@ msgstr "Rangordna modellerna efter det valda kriteriet."
 
 msgctxt "ParametricSurvivalAnalysis|"
 msgid "AIC"
-msgstr ""
+msgstr "AIC"
 
 msgctxt "ParametricSurvivalAnalysis|"
 msgid "BIC"
-msgstr ""
+msgstr "BIC"
 
 msgctxt "ParametricSurvivalAnalysis|"
 msgid "Log lik."
@@ -336,7 +336,7 @@ msgstr "Ta med en tabell med skattade koefficienter."
 
 msgctxt "ParametricSurvivalAnalysis|"
 msgid "Confidence intervals"
-msgstr ""
+msgstr "Konfidensintervall"
 
 msgctxt "ParametricSurvivalAnalysis|"
 msgid "Include confidence intervals for the coefficients."
@@ -348,7 +348,7 @@ msgstr "Ange konfidensnivån för konfidensintervallen."
 
 msgctxt "ParametricSurvivalAnalysis|"
 msgid "Coefficients covariance matrix"
-msgstr ""
+msgstr "Koefficienternas kovariansmatris"
 
 msgctxt "ParametricSurvivalAnalysis|"
 msgid ""
@@ -402,11 +402,11 @@ msgstr "Följd"
 
 msgctxt "ParametricSurvivalAnalysis|"
 msgid "Custom"
-msgstr ""
+msgstr "Anpassad"
 
 msgctxt "ParametricSurvivalAnalysis|"
 msgid "Number"
-msgstr ""
+msgstr "Antal"
 
 msgctxt "ParametricSurvivalAnalysis|"
 msgid "From"
@@ -422,7 +422,7 @@ msgstr ""
 
 msgctxt "ParametricSurvivalAnalysis|"
 msgid "Size"
-msgstr ""
+msgstr "Storlek"
 
 msgctxt "ParametricSurvivalAnalysis|"
 msgid "To"
@@ -461,19 +461,19 @@ msgstr "Teckenförklaring"
 
 msgctxt "ParametricSurvivalAnalysis|"
 msgid "Bottom"
-msgstr ""
+msgstr "Nederst"
 
 msgctxt "ParametricSurvivalAnalysis|"
 msgid "Left"
-msgstr ""
+msgstr "Till vänster"
 
 msgctxt "ParametricSurvivalAnalysis|"
 msgid "Top"
-msgstr ""
+msgstr "Överst"
 
 msgctxt "ParametricSurvivalAnalysis|"
 msgid "None"
-msgstr ""
+msgstr "Ingen"
 
 msgctxt "ParametricSurvivalAnalysis|"
 msgid "Theme"
@@ -509,7 +509,7 @@ msgstr "Ta med ett diagram med de predikterade överlevnadssannolikheterna."
 
 msgctxt "ParametricSurvivalAnalysis|"
 msgid "Kaplan-Meier"
-msgstr ""
+msgstr "Kaplan-Meier"
 
 msgctxt "ParametricSurvivalAnalysis|"
 msgid "Censoring events"
@@ -525,7 +525,7 @@ msgstr "Välj transformering för diagrammets x-axel"
 
 msgctxt "ParametricSurvivalAnalysis|"
 msgid "Log"
-msgstr ""
+msgstr "Logaritm"
 
 msgctxt "ParametricSurvivalAnalysis|"
 msgid "Y-axis transformation"
@@ -581,7 +581,7 @@ msgstr "Ange starttiden när en följd av tidsvärden används."
 
 msgctxt "ParametricSurvivalAnalysis|"
 msgid "Round steps"
-msgstr ""
+msgstr "Avrunda steg"
 
 msgctxt "ParametricSurvivalAnalysis|"
 msgid "Specify custom steps of the life time."
@@ -593,7 +593,7 @@ msgstr "Sammanför tabeller för olika mått"
 
 msgctxt "ParametricSurvivalAnalysis|"
 msgid "Diagnostics"
-msgstr ""
+msgstr "Diagnostik"
 
 msgctxt "ParametricSurvivalAnalysis|"
 msgid "Residual Plots"
@@ -625,7 +625,7 @@ msgstr "Visa ett histogram över residualerna för att bedöma deras fördelning
 
 msgctxt "ParametricSurvivalAnalysis|"
 msgid "Type"
-msgstr ""
+msgstr "Typ"
 
 msgctxt "ParametricSurvivalAnalysis|"
 msgid "Select the type of residuals to plot"
@@ -633,7 +633,7 @@ msgstr "Välj vilken typ av residualer som ska visas"
 
 msgctxt "ParametricSurvivalAnalysis|"
 msgid "Response"
-msgstr ""
+msgstr "Respons"
 
 msgctxt "ParametricSurvivalAnalysis|"
 msgid "Cox-Snell"
@@ -697,7 +697,7 @@ msgstr "Plottposition"
 
 msgctxt "ParametricSurvivalAnalysis|"
 msgid "Median"
-msgstr ""
+msgstr "Median"
 
 msgctxt "ParametricSurvivalAnalysis|"
 msgid "Benard"
@@ -709,7 +709,7 @@ msgstr "Hazen"
 
 msgctxt "ParametricSurvivalAnalysis|"
 msgid "Mean"
-msgstr ""
+msgstr "Medelvärde"
 
 msgctxt "ParametricSurvivalAnalysis|"
 msgid "Blom"
@@ -731,7 +731,7 @@ msgstr ""
 
 msgctxt "ParametricSurvivalAnalysis|"
 msgid "Johnson"
-msgstr ""
+msgstr "Johnson"
 
 msgctxt "ParametricSurvivalAnalysis|"
 msgid "Ties"
@@ -774,7 +774,7 @@ msgstr "Utdataformat"
 
 msgctxt "ParametricSurvivalAnalysis|"
 msgid "Include full dataset in subgroup analysis"
-msgstr ""
+msgstr "Inkludera hela datamängden i undergruppsanalysen"
 
 msgctxt "ParametricSurvivalAnalysis|"
 msgid "Compare models across distributions"
@@ -806,15 +806,15 @@ msgstr "Händelseindikator"
 
 msgctxt "SemiParametricSurvivalAnalysis|"
 msgid "Covariates"
-msgstr ""
+msgstr "Kovariater"
 
 msgctxt "SemiParametricSurvivalAnalysis|"
 msgid "Factors"
-msgstr ""
+msgstr "Faktorer"
 
 msgctxt "SemiParametricSurvivalAnalysis|"
 msgid "Weights"
-msgstr ""
+msgstr "Vikter"
 
 msgctxt "SemiParametricSurvivalAnalysis|"
 msgid "Censoring Type"
@@ -822,11 +822,11 @@ msgstr "Censureringstyp"
 
 msgctxt "SemiParametricSurvivalAnalysis|"
 msgid "Right"
-msgstr ""
+msgstr "Till höger"
 
 msgctxt "SemiParametricSurvivalAnalysis|"
 msgid "Counting"
-msgstr ""
+msgstr "Räkneprocess"
 
 msgctxt "SemiParametricSurvivalAnalysis|"
 msgid "Censoring summary"
@@ -834,7 +834,7 @@ msgstr "Sammanfattning av censurering"
 
 msgctxt "SemiParametricSurvivalAnalysis|"
 msgid "Method"
-msgstr ""
+msgstr "Metod"
 
 msgctxt "SemiParametricSurvivalAnalysis|"
 msgid "Efron"
@@ -872,15 +872,15 @@ msgstr "Frailty (slumpeffekt)"
 
 msgctxt "SemiParametricSurvivalAnalysis|"
 msgid "Distribution"
-msgstr ""
+msgstr "Fördelning"
 
 msgctxt "SemiParametricSurvivalAnalysis|"
 msgid "Gamma"
-msgstr ""
+msgstr "Gammafördelning"
 
 msgctxt "SemiParametricSurvivalAnalysis|"
 msgid "Gaussian"
-msgstr ""
+msgstr "Gaussisk"
 
 msgctxt "SemiParametricSurvivalAnalysis|"
 msgid "T"
@@ -892,11 +892,11 @@ msgstr "EM"
 
 msgctxt "SemiParametricSurvivalAnalysis|"
 msgid "AIC"
-msgstr ""
+msgstr "AIC"
 
 msgctxt "SemiParametricSurvivalAnalysis|"
 msgid "Fixed"
-msgstr ""
+msgstr "Fast"
 
 msgctxt "SemiParametricSurvivalAnalysis|"
 msgid "REML"
@@ -916,15 +916,15 @@ msgstr "θ"
 
 msgctxt "SemiParametricSurvivalAnalysis|"
 msgid "Model"
-msgstr ""
+msgstr "Modell"
 
 msgctxt "SemiParametricSurvivalAnalysis|"
 msgid "Components"
-msgstr ""
+msgstr "Komponenter"
 
 msgctxt "SemiParametricSurvivalAnalysis|"
 msgid "Statistics"
-msgstr ""
+msgstr "Statistik"
 
 msgctxt "SemiParametricSurvivalAnalysis|"
 msgid "Model fit"
@@ -936,7 +936,7 @@ msgstr "Ta med övergripande mått på modellanpassningen i utdata."
 
 msgctxt "SemiParametricSurvivalAnalysis|"
 msgid "Tests"
-msgstr ""
+msgstr "Test"
 
 msgctxt "SemiParametricSurvivalAnalysis|"
 msgid "Test all parameters of the H₁ model."
@@ -952,7 +952,7 @@ msgstr "Ta med likelihoodkvottestet i modellsammanfattningen."
 
 msgctxt "SemiParametricSurvivalAnalysis|"
 msgid "Wald"
-msgstr ""
+msgstr "Wald"
 
 msgctxt "SemiParametricSurvivalAnalysis|"
 msgid "Coefficients"
@@ -984,7 +984,7 @@ msgstr "Ta med frailty"
 
 msgctxt "SemiParametricSurvivalAnalysis|"
 msgid "Confidence intervals"
-msgstr ""
+msgstr "Konfidensintervall"
 
 msgctxt "SemiParametricSurvivalAnalysis|"
 msgid "Include confidence intervals for the coefficients."
@@ -996,7 +996,7 @@ msgstr "Diagram"
 
 msgctxt "SemiParametricSurvivalAnalysis|"
 msgid "Diagnostics"
-msgstr ""
+msgstr "Diagnostik"
 
 msgctxt "SemiParametricSurvivalAnalysis|"
 msgid "Proportional Hazards"
@@ -1026,11 +1026,11 @@ msgstr "KM"
 
 msgctxt "SemiParametricSurvivalAnalysis|"
 msgid "Rank"
-msgstr ""
+msgstr "Rang"
 
 msgctxt "SemiParametricSurvivalAnalysis|"
 msgid "Identity"
-msgstr ""
+msgstr "Identitet"
 
 msgctxt "SemiParametricSurvivalAnalysis|"
 msgid "Test terms"
@@ -1058,7 +1058,7 @@ msgstr "Residualhistogram"
 
 msgctxt "SemiParametricSurvivalAnalysis|"
 msgid "Type"
-msgstr ""
+msgstr "Typ"
 
 msgctxt "SemiParametricSurvivalAnalysis|"
 msgid "Martingale"
@@ -1086,7 +1086,7 @@ msgstr "Diagram"
 
 msgctxt "SurvivalPlot|"
 msgid "Type"
-msgstr ""
+msgstr "Typ"
 
 msgctxt "SurvivalPlot|"
 msgid "Survival"
@@ -1106,7 +1106,7 @@ msgstr "Komplementär log–log"
 
 msgctxt "SurvivalPlot|"
 msgid "Confidence interval"
-msgstr ""
+msgstr "Konfidensintervall"
 
 msgctxt "SurvivalPlot|"
 msgid "Risk table"
@@ -1152,23 +1152,23 @@ msgstr "Teckenförklaring"
 
 msgctxt "SurvivalPlot|"
 msgid "Bottom"
-msgstr ""
+msgstr "Nederst"
 
 msgctxt "SurvivalPlot|"
 msgid "Right"
-msgstr ""
+msgstr "Till höger"
 
 msgctxt "SurvivalPlot|"
 msgid "Left"
-msgstr ""
+msgstr "Till vänster"
 
 msgctxt "SurvivalPlot|"
 msgid "Top"
-msgstr ""
+msgstr "Överst"
 
 msgctxt "SurvivalPlot|"
 msgid "None"
-msgstr ""
+msgstr "Ingen"
 
 msgctxt "SurvivalPlot|"
 msgid "Theme"
@@ -1176,7 +1176,7 @@ msgstr "Tema"
 
 msgctxt "SurvivalPlot|"
 msgid "JASP"
-msgstr ""
+msgstr "JASP"
 
 msgctxt "SurvivalPlot|"
 msgid "ggsurvfit"
@@ -1345,12 +1345,16 @@ msgid ""
 "Add continuous variables as covariates to include them in the Cox regression "
 "model."
 msgstr ""
+"Lägg till kontinuerliga variabler som kovariater för att ta med dem i Cox-"
+"regressionsmodellen."
 
 msgctxt "ParametricSurvivalAnalysis|"
 msgid ""
 "Add categorical variables as factors to include them in the Cox regression "
 "model."
 msgstr ""
+"Lägg till kategoriska variabler som faktorer för att ta med dem i Cox-"
+"regressionsmodellen."
 
 msgctxt "ParametricSurvivalAnalysis|"
 msgid ""
@@ -1632,6 +1636,8 @@ msgid ""
 "Include the full dataset output in the subgroup analysis. This option is "
 "only available when the subgroup analysis is selected."
 msgstr ""
+"Inkludera resultaten för hela datamängden i undergruppsanalysen. "
+"Alternativet är bara tillgängligt när undergruppsanalysen är vald."
 
 msgctxt "ParametricSurvivalAnalysis|"
 msgid ""
@@ -1836,12 +1842,16 @@ msgid ""
 "Add continuous variables as covariates to include them in the Cox regression "
 "model."
 msgstr ""
+"Lägg till kontinuerliga variabler som kovariater för att ta med dem i Cox-"
+"regressionsmodellen."
 
 msgctxt "SemiParametricSurvivalAnalysis|"
 msgid ""
 "Add categorical variables as factors to include them in the Cox regression "
 "model."
 msgstr ""
+"Lägg till kategoriska variabler som faktorer för att ta med dem i Cox-"
+"regressionsmodellen."
 
 msgctxt "SemiParametricSurvivalAnalysis|"
 msgid ""
