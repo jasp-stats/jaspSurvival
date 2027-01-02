@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "POT-Creation-Date: 2027-01-02 05:52\n"
-"PO-Revision-Date: 2026-12-31 10:06+0000\n"
+"PO-Revision-Date: 2027-01-02 06:19+0000\n"
 "Last-Translator: Daniel Nylander "
 "<yeagersthlm2@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Swedish <https://hosted.weblate.org/projects/jasp/"
@@ -161,7 +161,7 @@ msgid "Kaplan-Meier Summary Table"
 msgstr "Sammanfattningstabell för Kaplan–Meier"
 
 msgid "%s%% CI"
-msgstr "%s %% intervall"
+msgstr "%s %% KI"
 
 msgid "Strata"
 msgstr "Strata"
@@ -179,7 +179,7 @@ msgid "Median Survival"
 msgstr "Medianöverlevnad"
 
 msgid "Lower"
-msgstr "Nedre"
+msgstr "Undre"
 
 msgid "Upper"
 msgstr "Övre"
