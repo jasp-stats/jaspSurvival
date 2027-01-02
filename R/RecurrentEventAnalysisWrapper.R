@@ -136,6 +136,7 @@
 #' @param timeType, Choose how Time describes the observation intervals. Each sequence starts at zero. Maximum likelihood uses an interval-count likelihood rather than an exact-event-time likelihood.
 #' @param ... options that are not an argument of this function: the options of an older version of the
 #'   analysis, to be used together with `version`. They are upgraded to the options of this version.
+#' @export
 RecurrentEventAnalysis <- function(
           data = NULL,
           version = "1",
